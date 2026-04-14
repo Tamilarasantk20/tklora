@@ -1,11 +1,9 @@
+# Loraloopwebsite - Responsive Website Design
 
-  # Responsive Website Design
+This is a code bundle for Responsive Website Design. The original project is available at https://www.figma.com/design/3dUOPwlX1RDmG7ZzDxI43W/Responsive-Website-Design.
 
-  This is a code bundle for Responsive Website Design. The original project is available at https://www.figma.com/design/3dUOPwlX1RDmG7ZzDxI43W/Responsive-Website-Design.
+## Running the code
 
-  ## Running the code
+Run `npm i` to install the dependencies.
 
-  Run `npm i` to install the dependencies.
-
-  Run `npm run dev` to start the development server.
-  
+Run `npm run dev` to start the development server.

@@ -8,70 +8,7 @@ import imgImage135 from "figma:asset/ef23a9aedd0d6b56e26e2a6379db441977b962e8.pn
 import imgImage131 from "figma:asset/cf31e812b350d794878316732de9dc42863611d4.png";
 import imgImage133 from "figma:asset/18110a4df5acac34f23ec4990a55463713d90bef.png";
 
-function TextGroupVertical3() {
-  return (
-    <div className="content-stretch flex flex-col items-start mb-[-1px] pb-[14px] relative shrink-0 text-white w-full" data-name="Text Group Vertical">
-      <p className="leading-[0] relative shrink-0 text-[0px] w-full">
-        <span className="leading-[76px] text-[68px]">{`Meet `}</span>
-        <span className="leading-[76px] text-[#14a148] text-[68px]">Lora</span>
-      </p>
-      <p className="leading-[76px] relative shrink-0 text-[68px] w-full">{`your Autonomous `}</p>
-    </div>
-  );
-}
-
-function TextGroupVertical2() {
-  return (
-    <div className="content-stretch flex flex-col font-['Satoshi:Black',sans-serif] items-start pb-px relative shrink-0 tracking-[-2.04px] w-full" data-name="Text Group Vertical">
-      <TextGroupVertical3 />
-      <p className="leading-[76px] relative shrink-0 text-[#14a148] text-[68px] w-full">{`AI Marketing Team `}</p>
-    </div>
-  );
-}
-
-function TextGroupVertical1() {
-  return (
-    <div className="content-stretch flex flex-col gap-[12px] items-center justify-center not-italic relative shrink-0 text-center w-full" data-name="Text Group Vertical">
-      <TextGroupVertical2 />
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[29px] relative shrink-0 text-[#9ca3af] text-[20px] w-[720px] whitespace-pre-wrap">
-        {`An AI agents work as a team that plans content, creates, publishes,  tracks performance, manages ads & keeps improving itself on autopilot`}
-        <br aria-hidden="true" />
-        your 24/7 marketing team that never sleeps.
-      </p>
-    </div>
-  );
-}
-
-function Frame() {
-  return (
-    <div className="content-stretch flex flex-col gap-[16px] items-center relative shrink-0 w-full max-w-[480px] px-4 md:px-0">
-      <div className="bg-[#1f2937] content-stretch flex gap-[12px] min-h-[68px] items-center px-[24px] py-[16px] relative rounded-[24px] shrink-0 w-full" data-name="Marketting/Input field">
-        <div aria-hidden="true" className="absolute border-2 border-[rgba(147,197,253,0.4)] border-solid inset-[-2px] pointer-events-none rounded-[26px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)]" />
-        <input
-          type="email"
-          placeholder="enter your mail"
-          className="flex-[1_0_0] font-['General_Sans:Medium',sans-serif] leading-[28px] min-h-px min-w-px bg-transparent border-none outline-none relative text-[#9ca3af] text-[18px] placeholder:text-[#9ca3af]"
-        />
-      </div>
-      <button
-        className="bg-[#2a3040] hover:bg-[#343a4f] active:bg-[#3d4456] transition-all duration-200 content-stretch flex gap-[8px] h-[48px] items-center justify-center px-[16px] relative rounded-[16px] shrink-0 w-[182px] cursor-pointer border-none outline-none hover:scale-105 active:scale-95"
-        data-name="Button"
-      >
-        <span className="font-['Satoshi:Bold',sans-serif] leading-[24px] not-italic text-[#6b7280] text-[16px] whitespace-nowrap">Join Waitlist</span>
-      </button>
-    </div>
-  );
-}
-
-function TextGroupVertical() {
-  return (
-    <div className="-translate-x-1/2 absolute content-stretch flex flex-col gap-[40px] items-center justify-center left-[calc(50%-1px)] top-[162px] w-[780px]" data-name="Text Group Vertical">
-      <TextGroupVertical1 />
-      <Frame />
-    </div>
-  );
-}
-
+/* ─── Character images (unchanged from original) ─── */
 function Group() {
   return (
     <div className="absolute bottom-[-14px] contents left-[92.04px]">
@@ -128,20 +65,90 @@ function Group1() {
   );
 }
 
+/* ─── Responsive slide wrapper ─── */
 function Slide() {
   return (
-    <div className="-translate-x-1/2 absolute bottom-[-20px] h-[260px] left-1/2 overflow-clip w-[1009.096px]" data-name="Slide 4:3 - 3">
-      <Group1 />
+    /* The inner div stays at 1009px so character positions never break.
+       The outer wrapper scales it down on small viewports. */
+    <div
+      className="absolute bottom-0 left-1/2 overflow-visible"
+      style={{ width: "min(1009px, 100vw)" }}
+      data-name="Slide 4:3 - 3"
+    >
+      <style>{`
+        @media (max-width: 1009px) {
+          [data-name="Slide 4:3 - 3"] {
+            transform: translateX(-50%) scale(calc(100vw / 1009)) !important;
+            transform-origin: bottom center !important;
+          }
+        }
+        @media (min-width: 1010px) {
+          [data-name="Slide 4:3 - 3"] {
+            transform: translateX(-50%) !important;
+          }
+        }
+      `}</style>
+      <div className="relative h-[260px] w-[1009px]">
+        <Group1 />
+      </div>
     </div>
   );
 }
 
 export default function IntroSection() {
   return (
-    <div className="relative w-full min-h-[890px] overflow-clip" data-name="Intro Section">
-      <div className="absolute bg-black min-h-[920px] inset-0 w-full" data-name="Background Shape" />
-      <div className="absolute bottom-[-134px] h-[537px] right-[249px] w-[786px] hidden lg:block" data-name="Banner Image Side Left" />
-      <TextGroupVertical />
+    <div
+      className="relative w-full overflow-hidden bg-black"
+      style={{ minHeight: "clamp(600px, 80vh, 960px)" }}
+      data-name="Intro Section"
+    >
+      {/* ── Hero text block ── */}
+      <div className="relative z-10 flex flex-col items-center justify-center text-center px-4 pt-[clamp(80px,12vh,180px)] pb-[clamp(220px,28vw,290px)]">
+        {/* Heading */}
+        <div
+          className="font-['Satoshi:Black',sans-serif] tracking-[-0.03em] text-white leading-[1.12] w-full max-w-[900px]"
+          data-name="Text Group Vertical"
+        >
+          <p className="text-[clamp(2.25rem,5.8vw,68px)]">
+            <span>Meet </span>
+            <span className="text-[#14a148]">Lora</span>
+          </p>
+          <p className="text-[clamp(2.25rem,5.8vw,68px)]">your Autonomous</p>
+          <p className="text-[clamp(2.25rem,5.8vw,68px)] text-[#14a148]">AI Marketing Team</p>
+        </div>
+
+        {/* Sub-text */}
+        <p className="mt-4 font-['General_Sans:Medium',sans-serif] leading-[1.5] text-[#9ca3af] text-[clamp(0.9375rem,1.6vw,20px)] max-w-[680px] w-full">
+          An AI agents work as a team that plans content, creates, publishes, tracks performance,
+          manages ads &amp; keeps improving itself on autopilot —
+          your 24/7 marketing team that never sleeps.
+        </p>
+
+        {/* CTA */}
+        <div className="mt-10 flex flex-col items-center gap-4 w-full max-w-[480px]">
+          <div
+            className="bg-[#1f2937] flex gap-3 items-center px-6 py-4 rounded-[24px] w-full relative"
+            data-name="Marketting/Input field"
+          >
+            <div aria-hidden="true" className="absolute border-2 border-[rgba(147,197,253,0.4)] border-solid inset-[-2px] pointer-events-none rounded-[26px]" />
+            <input
+              type="email"
+              placeholder="enter your mail"
+              className="flex-1 font-['General_Sans:Medium',sans-serif] leading-7 bg-transparent border-none outline-none text-[#9ca3af] text-[18px] placeholder:text-[#9ca3af] min-w-0"
+            />
+          </div>
+          <button
+            className="bg-[#2a3040] hover:bg-[#343a4f] active:bg-[#3d4456] transition-all duration-200 flex gap-2 h-12 items-center justify-center px-6 rounded-2xl w-[182px] cursor-pointer border-none outline-none hover:scale-105 active:scale-95"
+            data-name="Button"
+          >
+            <span className="font-['Satoshi:Bold',sans-serif] leading-6 text-[#6b7280] text-base whitespace-nowrap">
+              Join Waitlist
+            </span>
+          </button>
+        </div>
+      </div>
+
+      {/* ── Character images ── */}
       <Slide />
     </div>
   );

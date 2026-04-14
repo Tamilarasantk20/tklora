@@ -24,24 +24,24 @@ import IntroSection from "./IntroSection";
 
 function Cotnet() {
   return (
-    <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-[#1f2937] text-center w-[550px]" data-name="Cotnet">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[40px] tracking-[-0.8px] whitespace-nowrap">See it in action</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full relative shrink-0 text-[20px] w-[min-content]">Watch how Loraloop manage marketing end to end</p>
+    <div className="flex flex-col gap-[8px] items-center justify-center not-italic text-[#1f2937] text-center w-full max-w-[600px]" data-name="Cotnet">
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[1.2] text-[clamp(1.75rem,4vw,40px)] tracking-[-0.8px]">See it in action</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[1.4] text-[clamp(1rem,2vw,20px)] w-full">Watch how Loraloop manage marketing end to end</p>
     </div>
   );
 }
 
 function Frame17() {
   return (
-    <div className="col-1 h-[617px] ml-0 mt-0 relative rounded-[30px] row-1 w-[1115px]">
-      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[30px] size-full" src={imgFrame1171277025} />
+    <div className="relative rounded-[30px] w-full overflow-hidden" style={{ aspectRatio: "1115/617" }}>
+      <img alt="" className="absolute inset-0 w-full h-full object-cover pointer-events-none rounded-[30px]" src={imgFrame1171277025} />
     </div>
   );
 }
 
 function ProductLaunchVideo() {
   return (
-    <div className="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0" data-name="Product Launch Video">
+    <div className="w-full max-w-[1115px]" data-name="Product Launch Video">
       <Frame17 />
     </div>
   );
@@ -50,7 +50,7 @@ function ProductLaunchVideo() {
 function Cotnet1() {
   return (
     <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-[#1f2937] text-center" data-name="Cotnet">
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] relative shrink-0 text-[20px] w-[516px]">{`Don't take our word for it`}</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] relative shrink-0 text-[20px] w-full max-w-[520px] leading-[1.4] text-[clamp(1rem,2vw,20px)]">{`Don't take our word for it`}</p>
       <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[40px] tracking-[-0.8px] whitespace-nowrap">Ask any AI about Loraloop</p>
     </div>
   );
@@ -167,7 +167,7 @@ function Frame15() {
 
 function Frame13() {
   return (
-    <div className="bg-white content-stretch flex flex-col gap-[80px] items-center px-[80px] py-[120px] relative rounded-tl-[64px] rounded-tr-[64px] shrink-0">
+    <div className="bg-white w-full flex flex-col gap-[clamp(40px,5vw,80px)] items-center px-[clamp(16px,6vw,80px)] py-[clamp(60px,8vw,120px)] relative rounded-tl-[64px] rounded-tr-[64px] shrink-0">
       <Cotnet />
       <ProductLaunchVideo />
       <Frame15 />
@@ -178,7 +178,7 @@ function Frame13() {
 function Cotnet2() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-center justify-center not-italic relative shrink-0 text-center" data-name="Cotnet">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[40px] text-white tracking-[-0.8px] w-[796px]">AI employees that run your marketing end to end even while you sleep.</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[clamp(1.75rem,4vw,40px)] text-white tracking-[-0.8px] w-full max-w-[820px]">AI employees that run your marketing end to end even while you sleep.</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[29px] min-w-full relative shrink-0 text-[#9ca3af] text-[20px] w-[min-content]">You don’t need a large team to grow a business. Loraloop provides AI employees for marketing that handle daily work. From planning to execution, work gets done efficiently, 24/7.</p>
     </div>
   );
@@ -199,8 +199,8 @@ function TextGroupVertical4() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Text Group Vertical">
       <BadgeM />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[32px] text-white tracking-[-0.48px] w-[min-content]">Identify what’s trending and what my competitors are doing</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-80 relative shrink-0 text-[16px] text-white w-[min-content]">Mark analyzes market trends and competitor actions. He identifies which content types or topics will help me grow.</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.25rem,2.5vw,32px)] text-white tracking-[-0.48px] whitespace-normal">Identify what’s trending and what my competitors are doing</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-80 relative shrink-0 text-[clamp(0.875rem,1.5vw,16px)] text-white whitespace-normal">Mark analyzes market trends and competitor actions. He identifies which content types or topics will help me grow.</p>
     </div>
   );
 }
@@ -215,7 +215,7 @@ function LearnMoreContainer() {
 
 function FeatureTextGroup() {
   return (
-    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[40px] top-[40px] w-[420px]" data-name="Feature Text Group">
+    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[5%] top-[24px] w-[55%] max-w-[420px]" data-name="Feature Text Group">
       <TextGroupVertical4 />
       <LearnMoreContainer />
     </div>
@@ -224,7 +224,7 @@ function FeatureTextGroup() {
 
 function FeatureImageLarge() {
   return (
-    <div className="col-1 h-[530px] justify-self-stretch relative rounded-[30px] row-2 shrink-0" data-name="Feature Image Large">
+    <div className="col-span-1 min-h-[400px] md:h-[530px] justify-self-stretch relative rounded-[30px] shrink-0" data-name="Feature Image Large">
       <div aria-hidden="true" className="absolute inset-0 pointer-events-none rounded-[30px]">
         <div className="absolute bg-gradient-to-b from-[#0073ff] inset-0 rounded-[30px] to-[#0da2ff]" />
         <div className="absolute bg-size-[307.20001220703125px_307.20001220703125px] bg-top-left inset-0 mix-blend-plus-lighter opacity-40 rounded-[30px]" style={{ backgroundImage: `url('${imgFeatureImageLarge}')` }} />
@@ -262,8 +262,8 @@ function TextGroupVertical5() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Text Group Vertical">
       <BadgeM1 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[32px] text-black tracking-[-0.48px] w-[min-content]">Optimize my content for SEO and GEO to improve discoverability.</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 text-[16px] text-black w-[min-content] whitespace-pre-wrap">{`Shopie create seo optimised contents so ranks well whether in google or GEO like chatgpt, claude,  people find me easily.`}</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.125rem,2.5vw,32px)] text-black tracking-[-0.48px] whitespace-normal">Optimize my content for SEO and GEO to improve discoverability.</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 text-[clamp(0.875rem,1.5vw,16px)] text-black whitespace-normal">{`Shopie create seo optimised contents so ranks well whether in google or GEO like chatgpt, claude,  people find me easily.`}</p>
     </div>
   );
 }
@@ -278,7 +278,7 @@ function LearnMoreContainer1() {
 
 function FeatureTextGroup1() {
   return (
-    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[40px] top-[40px] w-[420px]" data-name="Feature Text Group">
+    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[5%] top-[24px] w-[55%] max-w-[420px]" data-name="Feature Text Group">
       <TextGroupVertical5 />
       <LearnMoreContainer1 />
     </div>
@@ -287,7 +287,7 @@ function FeatureTextGroup1() {
 
 function FeatureImageLarge1() {
   return (
-    <div className="col-2 h-[530px] justify-self-stretch relative rounded-[30px] row-2 shrink-0" data-name="Feature Image Large">
+    <div className="col-span-1 min-h-[400px] md:h-[530px] justify-self-stretch relative rounded-[30px] shrink-0" data-name="Feature Image Large">
       <div aria-hidden="true" className="absolute inset-0 pointer-events-none rounded-[30px]">
         <div className="absolute bg-gradient-to-b from-[#00e58d] inset-0 rounded-[30px] to-[#02a365]" />
         <div className="absolute bg-size-[307.20001220703125px_307.20001220703125px] bg-top-left inset-0 mix-blend-plus-lighter opacity-40 rounded-[30px]" style={{ backgroundImage: `url('${imgFeatureImageLarge}')` }} />
@@ -321,12 +321,12 @@ function TextGroupVertical6() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Text Group Vertical">
       <BadgeM2 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[32px] text-black tracking-[-0.48px] w-[min-content] whitespace-pre-wrap">
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.125rem,2.5vw,32px)] text-black tracking-[-0.48px] whitespace-normal whitespace-pre-wrap">
         {`Run and improve my `}
         <br aria-hidden="true" />
         Ad campaigns
       </p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 text-[16px] text-black w-[min-content]">Elena runs and scales my ad campaigns, making sure you get the best return on investment.</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 text-[clamp(0.875rem,1.5vw,16px)] text-black whitespace-normal">Elena runs and scales my ad campaigns, making sure you get the best return on investment.</p>
     </div>
   );
 }
@@ -341,7 +341,7 @@ function LearnMoreContainer2() {
 
 function FeatureTextGroup2() {
   return (
-    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[40px] top-[40px] w-[420px]" data-name="Feature Text Group">
+    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[5%] top-[24px] w-[55%] max-w-[420px]" data-name="Feature Text Group">
       <TextGroupVertical6 />
       <LearnMoreContainer2 />
     </div>
@@ -350,7 +350,7 @@ function FeatureTextGroup2() {
 
 function FeatureImageLarge2() {
   return (
-    <div className="col-2 justify-self-stretch relative rounded-[30px] row-4 self-stretch shrink-0" data-name="Feature Image Large">
+    <div className="col-span-1 min-h-[400px] justify-self-stretch relative rounded-[30px] self-stretch shrink-0" data-name="Feature Image Large">
       <div aria-hidden="true" className="absolute inset-0 pointer-events-none rounded-[30px]">
         <div className="absolute inset-0 rounded-[30px]" style={{ backgroundImage: "linear-gradient(139.307deg, rgb(255, 245, 183) 2.9127%, rgb(254, 236, 117) 96.261%), linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%)" }} />
         <div className="absolute backdrop-blur-[2px] bg-size-[1024px_1024px] bg-top-left inset-0 mix-blend-soft-light rounded-[30px]" style={{ backgroundImage: `url('${imgFeatureImageLarge1}')` }} />
@@ -385,8 +385,8 @@ function TextGroupVertical7() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Text Group Vertical">
       <BadgeM3 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[32px] text-white tracking-[-1px] w-[min-content]">Plan a marketing strategy for my business</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-90 relative shrink-0 text-[16px] text-white w-[min-content]">{`Lora turn my business goals into a clear execution plan. lora breaks down what needs to be done, assigns tasks to the right team, right members, & keeps everything aligned so my marketing runs in my voice.`}</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.125rem,2.5vw,32px)] text-white tracking-[-1px] whitespace-normal">Plan a marketing strategy for my business</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-90 relative shrink-0 text-[clamp(0.875rem,1.5vw,16px)] text-white whitespace-normal">{`Lora turn my business goals into a clear execution plan. lora breaks down what needs to be done, assigns tasks to the right team, right members, & keeps everything aligned so my marketing runs in my voice.`}</p>
     </div>
   );
 }
@@ -401,7 +401,7 @@ function LearnMoreContainer3() {
 
 function FeatureTextGroup3() {
   return (
-    <div className="-translate-y-1/2 absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[40px] top-[calc(50%-11px)] w-[578px]" data-name="Feature Text Group">
+    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[5%] top-[24px] w-[60%] max-w-[578px]" data-name="Feature Text Group">
       <TextGroupVertical7 />
       <LearnMoreContainer3 />
     </div>
@@ -410,7 +410,7 @@ function FeatureTextGroup3() {
 
 function FeatureHighlight1() {
   return (
-    <div className="col-[1/span_2] h-[360px] justify-self-stretch overflow-clip relative rounded-[30px] row-1 self-start shrink-0" data-name="Feature Highlight">
+    <div className="col-span-full min-h-[300px] md:min-h-[360px] justify-self-stretch overflow-clip relative rounded-[30px] self-start shrink-0" data-name="Feature Highlight">
       <div aria-hidden="true" className="absolute inset-0 pointer-events-none rounded-[30px]">
         <div className="absolute bg-gradient-to-b from-[#9500e5] inset-0 rounded-[30px] to-[#c31ded]" />
         <div className="absolute bg-size-[307.20001220703125px_307.20001220703125px] bg-top-left inset-0 mix-blend-plus-lighter opacity-40 rounded-[30px]" style={{ backgroundImage: `url('${imgFeatureImageLarge}')` }} />
@@ -455,7 +455,7 @@ function LearnMoreContainer4() {
 
 function FeatureTextGroup4() {
   return (
-    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[40px] top-[40px] w-[420px]" data-name="Feature Text Group">
+    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[5%] top-[24px] w-[55%] max-w-[420px]" data-name="Feature Text Group">
       <TextGroupVertical8 />
       <LearnMoreContainer4 />
     </div>
@@ -464,7 +464,7 @@ function FeatureTextGroup4() {
 
 function FeatureImageLarge3() {
   return (
-    <div className="col-1 justify-self-stretch relative rounded-[30px] row-4 self-stretch shrink-0" data-name="Feature Image Large">
+    <div className="col-span-1 min-h-[400px] justify-self-stretch relative rounded-[30px] self-stretch shrink-0" data-name="Feature Image Large">
       <div aria-hidden="true" className="absolute inset-0 pointer-events-none rounded-[30px]">
         <div className="absolute inset-0 rounded-[30px]" style={{ backgroundImage: "linear-gradient(rgba(21, 245, 227, 0.8) 0%, rgba(0, 110, 101, 0.8) 100%), linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%)" }} />
         <div className="absolute bg-size-[307.20001220703125px_307.20001220703125px] bg-top-left inset-0 mix-blend-plus-lighter opacity-40 rounded-[30px]" style={{ backgroundImage: `url('${imgFeatureImageLarge}')` }} />
@@ -498,8 +498,8 @@ function TextGroupVertical9() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-[732px]" data-name="Text Group Vertical">
       <BadgeM5 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[32px] text-black tracking-[-0.48px] w-[min-content]">Analyze every content performance and determine what’s working whats not</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full not-italic opacity-60 relative shrink-0 text-[18px] text-black w-[min-content] whitespace-pre-wrap">
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.125rem,2.5vw,32px)] text-black tracking-[-0.48px] whitespace-normal">Analyze every content performance and determine what’s working whats not</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full not-italic opacity-60 relative shrink-0 text-[clamp(0.9375rem,1.8vw,18px)] text-black whitespace-normal">
         {`Nick tracks performs of contes, posts, ads. `}
         <br aria-hidden="true" />
         He reports on what worked, what didn’t, and what to improve next.
@@ -518,7 +518,7 @@ function LearnMoreContainer5() {
 
 function FeatureTextGroup5() {
   return (
-    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[40px] top-[40px] w-[420px]" data-name="Feature Text Group">
+    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[5%] top-[24px] w-[55%] max-w-[420px]" data-name="Feature Text Group">
       <TextGroupVertical9 />
       <LearnMoreContainer5 />
     </div>
@@ -527,7 +527,7 @@ function FeatureTextGroup5() {
 
 function FeatureImageLarge4() {
   return (
-    <div className="col-[1/span_2] h-[360px] justify-self-stretch relative rounded-[30px] row-5 self-start shrink-0" data-name="Feature Image Large">
+    <div className="col-span-full min-h-[300px] md:min-h-[360px] justify-self-stretch relative rounded-[30px] self-start shrink-0" data-name="Feature Image Large">
       <div aria-hidden="true" className="absolute inset-0 pointer-events-none rounded-[30px]">
         <div className="absolute inset-0 rounded-[30px]" style={{ backgroundImage: "linear-gradient(rgba(39, 187, 255, 0.8) 0%, rgba(6, 150, 194, 0.8) 100%), linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%)" }} />
         <div className="absolute backdrop-blur-[2px] inset-0 mix-blend-soft-light opacity-30 overflow-hidden rounded-[30px]">
@@ -564,8 +564,8 @@ function TextGroupVertical10() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Text Group Vertical">
       <BadgeM6 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[32px] text-black tracking-[-0.48px] w-[min-content]">Writes content that attracts customers.</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 text-[16px] text-black w-[min-content]">Clara writes my blogs, emails, threads, newsletters, Social posts and other persuasive content that drives action.</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.125rem,2.5vw,32px)] text-black tracking-[-0.48px] whitespace-normal">Writes content that attracts customers.</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 text-[clamp(0.875rem,1.5vw,16px)] text-black whitespace-normal">Clara writes my blogs, emails, threads, newsletters, Social posts and other persuasive content that drives action.</p>
     </div>
   );
 }
@@ -580,7 +580,7 @@ function LearnMoreContainer6() {
 
 function FeatureTextGroup6() {
   return (
-    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[40px] top-[40.5px] w-[240px]" data-name="Feature Text Group">
+    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[5%] top-[24px] w-[55%] max-w-[280px]" data-name="Feature Text Group">
       <TextGroupVertical10 />
       <LearnMoreContainer6 />
     </div>
@@ -589,7 +589,7 @@ function FeatureTextGroup6() {
 
 function FeatureHighlight2() {
   return (
-    <div className="backdrop-blur-[4.5px] flex-[1_0_0] h-[530px] min-h-px min-w-px relative rounded-[30px]" data-name="Feature Highlight" style={{ backgroundImage: "linear-gradient(-9.56273deg, rgba(38, 193, 250, 0.8) 0.25815%, rgba(94, 212, 255, 0.8) 83.051%), linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%)" }}>
+    <div className="backdrop-blur-[4.5px] flex-[1_1_280px] min-h-[380px] md:h-[530px] min-w-0 relative rounded-[30px]" data-name="Feature Highlight" style={{ backgroundImage: "linear-gradient(-9.56273deg, rgba(38, 193, 250, 0.8) 0.25815%, rgba(94, 212, 255, 0.8) 83.051%), linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%)" }}>
       <div className="overflow-clip relative rounded-[inherit] size-full">
         <FeatureTextGroup6 />
         <div className="-translate-x-1/2 absolute bottom-[-21px] h-[252px] left-[calc(50%+134px)] w-[264px]" data-name="Gemini_Generated_Image_bewxcwbewxcwbewx 2">
@@ -619,8 +619,8 @@ function TextGroupVertical11() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] h-[358px] items-start relative shrink-0 w-full" data-name="Text Group Vertical">
       <BadgeM7 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[32px] text-black tracking-[-0.48px] w-[min-content]">Create TikTok, Insta, YouTube Videos</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 text-[16px] text-black w-[min-content]">Theo turns your ideas into engaging video content for your brand. plans and scripts your short-form videos for platforms like TikTok or YouTube, boosting engagement.</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.125rem,2.5vw,32px)] text-black tracking-[-0.48px] whitespace-normal">Create TikTok, Insta, YouTube Videos</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 text-[clamp(0.875rem,1.5vw,16px)] text-black whitespace-normal">Theo turns your ideas into engaging video content for your brand. plans and scripts your short-form videos for platforms like TikTok or YouTube, boosting engagement.</p>
     </div>
   );
 }
@@ -635,7 +635,7 @@ function LearnMoreContainer7() {
 
 function FeatureTextGroup7() {
   return (
-    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[40px] top-[39.5px] w-[240px]" data-name="Feature Text Group">
+    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[5%] top-[24px] w-[55%] max-w-[280px]" data-name="Feature Text Group">
       <TextGroupVertical11 />
       <LearnMoreContainer7 />
     </div>
@@ -644,7 +644,7 @@ function FeatureTextGroup7() {
 
 function FeatureImageLarge5() {
   return (
-    <div className="flex-[1_0_0] h-[530px] min-h-px min-w-px relative rounded-[30px]" data-name="Feature Image Large">
+    <div className="flex-[1_1_280px] min-h-[380px] md:h-[530px] min-w-0 relative rounded-[30px]" data-name="Feature Image Large">
       <div aria-hidden="true" className="absolute inset-0 pointer-events-none rounded-[30px]">
         <div className="absolute inset-0 rounded-[30px]" style={{ backgroundImage: "linear-gradient(rgba(116, 132, 252, 0.5) 0%, rgba(19, 7, 242, 0.5) 100%), linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%)" }} />
         <div className="absolute backdrop-blur-[2px] bg-size-[1024px_1024px] bg-top-left inset-0 mix-blend-soft-light opacity-60 rounded-[30px]" style={{ backgroundImage: `url('${imgFeatureImageLarge1}')` }} />
@@ -679,8 +679,8 @@ function TextGroupVertical12() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Text Group Vertical">
       <BadgeM8 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[32px] text-black tracking-[-0.48px] w-[min-content]">Creates scroll-stopping posts and carousels</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 text-[16px] text-black w-[min-content]">Steve Design scroll-stopping visuals and carousels that reflect my brand and grab attention in all platforms</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.125rem,2.5vw,32px)] text-black tracking-[-0.48px] whitespace-normal">Creates scroll-stopping posts and carousels</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 text-[clamp(0.875rem,1.5vw,16px)] text-black whitespace-normal">Steve Design scroll-stopping visuals and carousels that reflect my brand and grab attention in all platforms</p>
     </div>
   );
 }
@@ -695,7 +695,7 @@ function LearnMoreContainer8() {
 
 function FeatureTextGroup8() {
   return (
-    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[40px] top-[40.5px] w-[240px]" data-name="Feature Text Group">
+    <div className="absolute content-stretch flex flex-col gap-[32px] items-start justify-center left-[5%] top-[24px] w-[55%] max-w-[280px]" data-name="Feature Text Group">
       <TextGroupVertical12 />
       <LearnMoreContainer8 />
     </div>
@@ -704,7 +704,7 @@ function FeatureTextGroup8() {
 
 function FeatureImageLarge6() {
   return (
-    <div className="flex-[1_0_0] h-[530px] min-h-px min-w-px overflow-clip relative rounded-[30px]" data-name="Feature Image Large">
+    <div className="flex-[1_1_280px] min-h-[380px] md:h-[530px] min-w-0 overflow-clip relative rounded-[30px]" data-name="Feature Image Large">
       <div aria-hidden="true" className="absolute inset-0 pointer-events-none rounded-[30px]">
         <div className="absolute inset-0 rounded-[30px]" style={{ backgroundImage: "linear-gradient(rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 100%), linear-gradient(140.06deg, rgb(255, 219, 211) 0%, rgb(255, 221, 181) 96.708%)" }} />
         <div className="absolute bg-size-[8.640000343322754px_8.640000343322754px] bg-top-left inset-0 opacity-30 rounded-[30px]" style={{ backgroundImage: `url('${imgFeatureImageLarge2}')` }} />
@@ -722,7 +722,7 @@ function FeatureImageLarge6() {
 
 function Frame27() {
   return (
-    <div className="col-[1/span_2] content-start flex flex-wrap gap-[32px] h-[530px] items-start justify-self-stretch relative row-3 shrink-0">
+    <div className="col-span-full content-start flex flex-wrap gap-[16px] md:gap-[32px] h-auto items-start justify-self-stretch relative shrink-0">
       <FeatureHighlight2 />
       <FeatureImageLarge5 />
       <FeatureImageLarge6 />
@@ -732,7 +732,7 @@ function Frame27() {
 
 function FeatureHighlight() {
   return (
-    <div className="h-[2576px] relative shrink-0 w-full" data-name="Feature Highlight">
+    <div className="h-auto relative shrink-0 w-full" data-name="Feature Highlight">
       <div className="
         grid relative w-full
         gap-x-4 gap-y-4 px-4 py-8
@@ -759,7 +759,7 @@ function FeatureHighlight() {
 
 function MainContent() {
   return (
-    <div className="bg-black content-stretch flex flex-col gap-[80px] items-center overflow-clip py-[120px] relative shrink-0 w-full" data-name="Main Content">
+    <div className="bg-black content-stretch flex flex-col gap-[clamp(40px,5vw,80px)] items-center overflow-clip py-[clamp(60px,8vw,120px)] px-[clamp(16px,4vw,40px)] relative shrink-0 w-full" data-name="Main Content">
       <Cotnet2 />
       <FeatureHighlight />
       <div className="bg-[#1877f2] content-stretch flex gap-[8px] h-[48px] items-center justify-center px-[16px] relative rounded-[120px] shrink-0 w-[320px]" data-name="Button">
@@ -771,7 +771,7 @@ function MainContent() {
 
 function ProductLaunchVideoSection() {
   return (
-    <div className="content-stretch flex flex-col items-center relative shrink-0 w-[1280px]" data-name="Product Launch Video Section">
+    <div className="content-stretch flex flex-col items-center relative shrink-0 w-full" data-name="Product Launch Video Section">
       <Frame13 />
       <MainContent />
     </div>
@@ -798,7 +798,7 @@ function Frame29() {
 
 function Frame28() {
   return (
-    <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-center w-[520px]">
+    <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic text-center w-full max-w-[520px]">
       <p className="font-['General_Sans:Medium',sans-serif] leading-[18px] relative shrink-0 text-[#14a148] text-[13px] tracking-[0.3px] w-full">HOW IT WORKS</p>
       <Frame29 />
     </div>
@@ -882,7 +882,7 @@ function Container8() {
 
 function Container5() {
   return (
-    <div className="bg-white h-full relative rounded-[24px] shrink-0 w-[357px]" data-name="Container">
+    <div className="bg-white h-full relative rounded-[24px] shrink-0 w-full max-w-[357px]" data-name="Container">
       <div className="content-stretch flex flex-col items-start overflow-clip relative rounded-[inherit] size-full">
         <PhoneCard />
         <Container8 />
@@ -970,7 +970,7 @@ function Container13() {
 
 function Container10() {
   return (
-    <div className="bg-white h-full relative rounded-[24px] shrink-0 w-[357px]" data-name="Container">
+    <div className="bg-white h-full relative rounded-[24px] shrink-0 w-full max-w-[357px]" data-name="Container">
       <div className="content-stretch flex flex-col items-start overflow-clip relative rounded-[inherit] size-full">
         <PhoneCard1 />
         <Container13 />
@@ -1130,7 +1130,7 @@ function Container4() {
   return (
     <div className="relative shrink-0 w-full" data-name="Container">
       <div className="flex flex-row items-center justify-center size-full">
-        <div className="content-stretch flex gap-[24px] items-center justify-center px-[80px] relative w-full">
+        <div className="flex flex-wrap gap-[24px] items-center justify-center px-[clamp(16px,5vw,80px)] relative w-full">
           <div className="flex flex-row items-center self-stretch">
             <Container5 />
           </div>
@@ -1146,9 +1146,9 @@ function Container4() {
 
 function App() {
   return (
-    <div className="bg-white h-[913px] relative shrink-0 w-full" data-name="App">
+    <div className="bg-white h-auto relative shrink-0 w-full" data-name="App">
       <div className="flex flex-col items-center justify-center size-full">
-        <div className="content-stretch flex flex-col gap-[80px] items-center justify-center pt-[40px] px-[80px] relative size-full">
+        <div className="content-stretch flex flex-col gap-[clamp(32px,5vw,80px)] items-center justify-center pt-[40px] px-[clamp(16px,6vw,80px)] relative w-full py-12">
           <Frame28 />
           <Container4 />
         </div>
@@ -1160,15 +1160,15 @@ function App() {
 function Frame32() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-center relative shrink-0 w-full">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[56px] relative shrink-0 text-[#1f2937] text-[48px] tracking-[-1.2px] whitespace-nowrap">Integrations supported.</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full relative shrink-0 text-[#6b7280] text-[18px] w-[min-content]">From social media platforms to ecommerce, leads etc, our integrations make it easy to keep everything connected.</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[56px] relative shrink-0 text-[#1f2937] text-[clamp(1.75rem,4vw,48px)] tracking-[-1.2px]">Integrations supported.</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] relative shrink-0 text-[#6b7280] text-[18px] w-full text-center">From social media platforms to ecommerce, leads etc, our integrations make it easy to keep everything connected.</p>
     </div>
   );
 }
 
 function Container29() {
   return (
-    <div className="content-stretch flex flex-col gap-[8px] items-center not-italic relative shrink-0 text-center w-[520px]" data-name="Container">
+    <div className="content-stretch flex flex-col gap-[8px] items-center not-italic text-center w-full" data-name="Container">
       <p className="font-['General_Sans:Medium',sans-serif] leading-[18px] relative shrink-0 text-[#14a148] text-[13px] tracking-[0.3px] whitespace-nowrap">INTEGRATION</p>
       <Frame32 />
     </div>
@@ -2005,7 +2005,7 @@ function Container40() {
 
 function Container30() {
   return (
-    <div className="content-stretch flex flex-col gap-[24px] h-[216px] items-center relative shrink-0 w-full" data-name="Container">
+    <div className="content-stretch flex flex-col gap-[24px] h-auto items-center relative shrink-0 w-full overflow-x-hidden" data-name="Container">
       <Container31 />
       <Container36 />
       <Container40 />
@@ -2015,7 +2015,7 @@ function Container30() {
 
 function Container28() {
   return (
-    <div className="relative shrink-0 w-[896px]" data-name="Container">
+    <div className="relative shrink-0 w-full max-w-[896px]" data-name="Container">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col gap-[63px] items-center relative w-full">
         <Container29 />
         <Container30 />
@@ -2038,9 +2038,9 @@ function DesignLora() {
 
 function Cotnet3() {
   return (
-    <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-center w-[620px]" data-name="Cotnet">
+    <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-center w-full max-w-[620px] px-4" data-name="Cotnet">
       <p className="font-['General_Sans:Medium',sans-serif] leading-[18px] relative shrink-0 text-[#14a148] text-[13px] tracking-[0.3px] whitespace-nowrap">WHY US?</p>
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[40px] text-white tracking-[-0.8px] whitespace-nowrap">Marketing that runs itself.</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[clamp(2rem,3.5vw,48px)] relative shrink-0 text-[clamp(1.75rem,3.5vw,40px)] text-white tracking-[-0.8px] whitespace-normal">Marketing that runs itself.</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full relative shrink-0 text-[#99a1af] text-[18px] w-[min-content] whitespace-pre-wrap">{`Get work done across all channels  without hiring or managing people.`}</p>
     </div>
   );
@@ -2823,8 +2823,8 @@ function Container94() {
 
 function Container41() {
   return (
-    <div className="bg-[#18181b] h-[614px] relative rounded-[24px] shrink-0 w-[1120px]" data-name="Container">
-      <div className="content-stretch flex flex-col items-start overflow-clip p-px relative rounded-[inherit] size-full">
+    <div className="bg-[#18181b] h-auto relative rounded-[24px] shrink-0 w-full max-w-[1120px] overflow-x-auto" data-name="Container">
+      <div className="content-stretch flex flex-col items-start p-px relative rounded-[inherit] size-full min-w-[560px]">
         <Container42 />
         <Container47 />
         <Container54 />
@@ -2853,8 +2853,8 @@ function Frame38() {
 
 function Cotnet4() {
   return (
-    <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-center text-white w-[620px]" data-name="Cotnet">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[40px] tracking-[-0.8px] whitespace-nowrap">Pricing</p>
+    <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-center text-white w-full max-w-[620px] px-4" data-name="Cotnet">
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[clamp(2rem,3.5vw,48px)] relative shrink-0 text-[clamp(1.75rem,3.5vw,40px)] tracking-[-0.8px] whitespace-normal">Pricing</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full relative shrink-0 text-[20px] w-[min-content]">Watch how Loraloop manage marketing end to end</p>
     </div>
   );
@@ -3845,7 +3845,7 @@ function Container110() {
 
 function Frame21() {
   return (
-    <div className="content-stretch flex gap-[20px] items-end relative shrink-0">
+    <div className="content-stretch flex flex-wrap gap-[20px] items-end justify-center relative shrink-0 w-full">
       <div className="bg-[#151515] h-[503px] relative rounded-[16px] shrink-0 w-[282px]" data-name="PricingCard">
         <div className="content-stretch flex items-center overflow-clip p-[0.781px] relative rounded-[inherit] size-full">
           <Container101 />
@@ -3880,7 +3880,7 @@ function Frame42() {
 
 function PriceAndFaq() {
   return (
-    <div className="bg-black content-stretch flex flex-col gap-[120px] items-center overflow-clip pl-[45px] pr-[47px] py-[80px] relative shrink-0 w-[1282px]" data-name="Price and FAQ">
+    <div className="bg-black content-stretch flex flex-col gap-[clamp(40px,8vw,120px)] items-center overflow-clip px-[clamp(16px,4vw,80px)] py-[clamp(40px,6vw,80px)] relative w-full" data-name="Price and FAQ">
       <Frame38 />
       <Frame42 />
     </div>
@@ -3890,7 +3890,7 @@ function PriceAndFaq() {
 function Frame36() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-center relative shrink-0 w-full">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[#1f2937] text-[40px] tracking-[-0.8px] whitespace-nowrap">{`Don't take our word for it`}</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[#1f2937] text-[clamp(1.75rem,3.5vw,40px)] tracking-[-0.8px] whitespace-normal">{`Don't take our word for it`}</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full relative shrink-0 text-[#374151] text-[18px] w-[min-content]">{`Here's what our customers think about AI agents.`}</p>
     </div>
   );
@@ -3907,7 +3907,7 @@ function Container113() {
 
 function PhoneCard3() {
   return (
-    <div className="h-full relative rounded-[20px] shrink-0 w-[452px]" data-name="PhoneCard">
+    <div className="h-full relative rounded-[20px] shrink-0 w-full max-w-[452px] min-h-[200px]" data-name="PhoneCard">
       <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[20px]">
         <img alt="" className="absolute h-[102.37%] left-[-1.85%] max-w-none top-[-1.16%] w-[103.7%]" src={imgPhoneCard} />
       </div>
@@ -3929,7 +3929,7 @@ function Container115() {
 
 function Container114() {
   return (
-    <div className="bg-white h-[400px] relative rounded-[32px] shrink-0 w-full" data-name="Container">
+    <div className="bg-white min-h-[280px] relative rounded-[32px] shrink-0 w-full" data-name="Container">
       <div className="content-stretch flex items-start overflow-clip relative rounded-[inherit] size-full">
         <PhoneCard3 />
         <Container115 />
@@ -4005,8 +4005,8 @@ function Frame31() {
 
 function Cotnet5() {
   return (
-    <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-center text-white w-[620px]" data-name="Cotnet">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[40px] tracking-[-0.8px] whitespace-nowrap">Frequently Asked Questions</p>
+    <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-center text-white w-full max-w-[620px] px-4" data-name="Cotnet">
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[clamp(2rem,3.5vw,48px)] relative shrink-0 text-[clamp(1.75rem,3.5vw,40px)] tracking-[-0.8px] whitespace-normal">Frequently Asked Questions</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full relative shrink-0 text-[20px] w-[min-content]">Watch how Loraloop manage marketing end to end</p>
     </div>
   );
@@ -4022,9 +4022,9 @@ function Collapse() {
 
 function Frame22() {
   return (
-    <div className="content-stretch flex flex-col gap-[23px] items-start not-italic relative shrink-0 w-[877.57px]">
-      <p className="font-['Satoshi:Bold',sans-serif] h-[22px] leading-[24px] min-w-full opacity-88 relative shrink-0 text-[18px] text-white w-[min-content]">How long until we deliver your first blog post?</p>
-      <div className="flex flex-col font-['General_Sans:Medium',sans-serif] justify-center leading-[0] opacity-80 relative shrink-0 text-[#e5e7eb] text-[16px] w-[765.369px]">
+    <div className="content-stretch flex flex-col gap-[23px] items-start not-italic relative shrink-0 w-full min-w-0">
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[24px] w-full opacity-88 relative shrink-0 text-[clamp(0.9375rem,1.8vw,18px)] text-white whitespace-normal">How long until we deliver your first blog post?</p>
+      <div className="flex flex-col font-['General_Sans:Medium',sans-serif] justify-center leading-[0] opacity-80 relative shrink-0 text-[#e5e7eb] text-[16px] w-full">
         <p className="leading-[22px]">Really boy law county she unable her sister. Feet you off its like like six. Among sex are leave law built now. In built table in an rapid blush. Merits behind on afraid or warmly.</p>
       </div>
     </div>
@@ -4120,7 +4120,7 @@ function Frame18() {
 
 function Frame20() {
   return (
-    <div className="content-stretch flex flex-col items-start relative shrink-0 w-[924px]">
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full max-w-[924px]">
       <Frame18 />
     </div>
   );
@@ -4128,7 +4128,7 @@ function Frame20() {
 
 function Frame19() {
   return (
-    <div className="content-stretch flex flex-col gap-[42px] items-center justify-center relative shrink-0 w-[1120px]">
+    <div className="content-stretch flex flex-col gap-[42px] items-center justify-center relative shrink-0 w-full">
       <Cotnet5 />
       <Frame20 />
     </div>
@@ -4137,7 +4137,7 @@ function Frame19() {
 
 function PriceAndFaq1() {
   return (
-    <div className="bg-black content-stretch flex flex-col items-center overflow-clip pb-[156px] pl-[45px] pr-[47px] pt-[80px] relative shrink-0 w-[1282px]" data-name="Price and FAQ">
+    <div className="bg-black content-stretch flex flex-col items-center overflow-clip pb-[clamp(60px,12vw,156px)] px-[clamp(16px,4vw,80px)] pt-[clamp(40px,6vw,80px)] relative w-full" data-name="Price and FAQ">
       <Frame19 />
     </div>
   );
@@ -4214,7 +4214,7 @@ function Container119() {
 
 function Frame43() {
   return (
-    <div className="content-stretch flex gap-[24px] h-[376px] items-center relative shrink-0 w-full">
+    <div className="content-stretch flex flex-wrap gap-[24px] h-auto items-start relative shrink-0 w-full">
       <div className="flex flex-[1_0_0] flex-row items-center self-stretch">
         <Container116 />
       </div>
@@ -4233,7 +4233,7 @@ function Frame43() {
 
 function Frame11() {
   return (
-    <div className="content-stretch flex gap-[14px] items-center justify-center relative shrink-0 w-[750px]">
+    <div className="content-stretch flex gap-[14px] items-center justify-center relative shrink-0 w-full max-w-[750px] overflow-hidden">
       <div className="h-[116.52px] relative shrink-0 w-[129.728px]">
         <div className="absolute inset-[-8.18%_-7.34%_-8.17%_-7.34%]">
           <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 148.775 135.571">
@@ -4248,7 +4248,7 @@ function Frame11() {
 
 function Footer() {
   return (
-    <div className="bg-white content-stretch flex flex-col gap-[32px] items-center justify-center p-[80px] relative shrink-0 w-[1280px]" data-name="Footer">
+    <div className="bg-white content-stretch flex flex-col gap-[32px] items-center justify-center p-[clamp(24px,6vw,80px)] relative w-full" data-name="Footer">
       <Frame43 />
       <Frame11 />
     </div>
@@ -4257,7 +4257,7 @@ function Footer() {
 
 function Frame33() {
   return (
-    <div className="content-stretch flex flex-col items-start relative shrink-0 w-[1280px]">
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full">
       <Frame14 />
       <Frame31 />
       <PriceAndFaq1 />
@@ -4376,8 +4376,18 @@ export default function LandingPage() {
   return (
     <div className="bg-white content-stretch flex gap-[10px] items-center relative size-full" data-name="landing Page">
       <Frame33 />
-      <div className="-translate-x-1/2 absolute backdrop-blur-[8px] bg-[rgba(243,246,251,0.9)] content-stretch flex items-start justify-between left-1/2 px-[24px] py-[8px] rounded-[30px] shadow-[0px_36.858px_13.981px_0px_rgba(227,233,254,0.02),0px_2.542px_5.084px_0px_rgba(186,201,250,0.15)] top-[32px] w-[1120px]" data-name="Header">
-        <Frame2 />
+      {/* Responsive header */}
+      <div
+        className="-translate-x-1/2 absolute backdrop-blur-[8px] bg-[rgba(243,246,251,0.9)] flex items-center justify-between left-1/2 px-[24px] py-[8px] rounded-[30px] shadow-[0px_36.858px_13.981px_0px_rgba(227,233,254,0.02),0px_2.542px_5.084px_0px_rgba(186,201,250,0.15)] top-[20px] w-[calc(100%-32px)] max-w-[1120px]"
+        data-name="Header"
+      >
+        {/* Logo always visible */}
+        <Wordmark />
+        {/* Nav links – hidden on mobile */}
+        <div className="hidden md:flex">
+          <Frame8 />
+        </div>
+        {/* CTA buttons */}
         <Frame7 />
       </div>
     </div>

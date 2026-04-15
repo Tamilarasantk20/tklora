@@ -9,6 +9,13 @@ export default function FeatureGridResponsive() {
         overflow-x: hidden;
       }
 
+      /* Reordered grid: Lora(full) | Mark+Sophie | Clara+Theo+Steve(full) | Sarah+Elena | Nick(full) */
+      @media (min-width: 768px) {
+        [data-name="Feature Highlight"][data-reordered="true"] {
+          grid-template-rows: fit-content(100%) minmax(0,1fr) fit-content(100%) minmax(0,1fr) fit-content(100%) !important;
+        }
+      }
+
       /* Feature cards responsive */
       [data-name="Feature Image Large"],
       [data-name="Feature Highlight"] > div[class*="col-"] {

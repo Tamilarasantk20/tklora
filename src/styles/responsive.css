@@ -1,0 +1,49 @@
+/* =============================================================
+   Responsive Utility Classes
+   Uses clamp() for fluid scaling – defined here as plain CSS
+   to avoid PostCSS issues with commas inside Tailwind arbitrary values.
+   ============================================================= */
+
+/* --- Font sizes --- */
+.rfs-16  { font-size: clamp(0.875rem, 1.5vw, 1rem); }
+.rfs-18  { font-size: clamp(0.9375rem, 1.8vw, 1.125rem); }
+.rfs-20  { font-size: clamp(1rem, 2vw, 1.25rem); }
+.rfs-20b { font-size: clamp(0.9375rem, 1.6vw, 20px); }
+.rfs-32  { font-size: clamp(1.25rem, 2.5vw, 2rem); }
+.rfs-32b { font-size: clamp(1.125rem, 2.5vw, 2rem); }
+.rfs-40  { font-size: clamp(1.75rem, 4vw, 2.5rem); }
+.rfs-40b { font-size: clamp(1.75rem, 3.5vw, 2.5rem); }
+.rfs-48  { font-size: clamp(1.75rem, 4vw, 3rem); }
+.rfs-68  { font-size: clamp(2.25rem, 5.8vw, 68px); }
+
+/* --- Line heights --- */
+.rlh-tight   { line-height: 1.2; }
+.rlh-snug    { line-height: 1.4; }
+.rlh-normal  { line-height: 1.5; }
+.rlh-relaxed { line-height: 1.6; }
+.rlh-48      { line-height: clamp(2rem, 3.5vw, 3rem); }
+
+/* --- Gap --- */
+.rgap-80   { gap: clamp(40px, 5vw, 80px); }
+.rgap-80b  { gap: clamp(40px, 6vw, 80px); }
+.rgap-80c  { gap: clamp(32px, 5vw, 80px); }
+.rgap-120  { gap: clamp(40px, 8vw, 120px); }
+
+/* --- Padding X (horizontal) --- */
+.rpx-40  { padding-left: clamp(16px, 4vw, 40px);  padding-right: clamp(16px, 4vw, 40px); }
+.rpx-80  { padding-left: clamp(16px, 6vw, 80px);  padding-right: clamp(16px, 6vw, 80px); }
+.rpx-80b { padding-left: clamp(16px, 5vw, 80px);  padding-right: clamp(16px, 5vw, 80px); }
+.rpx-80c { padding-left: clamp(16px, 4vw, 80px);  padding-right: clamp(16px, 4vw, 80px); }
+
+/* --- Padding Y (vertical) --- */
+.rpy-80  { padding-top: clamp(40px, 6vw, 80px);   padding-bottom: clamp(40px, 6vw, 80px); }
+.rpy-120 { padding-top: clamp(60px, 8vw, 120px);  padding-bottom: clamp(60px, 8vw, 120px); }
+
+/* --- Padding individual sides --- */
+.rpt-80  { padding-top: clamp(40px, 6vw, 80px); }
+.rpt-180 { padding-top: clamp(80px, 12vh, 180px); }
+.rpb-156 { padding-bottom: clamp(60px, 12vw, 156px); }
+.rpb-290 { padding-bottom: clamp(220px, 28vw, 290px); }
+
+/* --- Padding all sides --- */
+.rp-80   { padding: clamp(24px, 6vw, 80px); }

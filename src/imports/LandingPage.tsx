@@ -25,8 +25,8 @@ import IntroSection from "./IntroSection";
 function Cotnet() {
   return (
     <div className="flex flex-col gap-[8px] items-center justify-center not-italic text-[#1f2937] text-center w-full max-w-[600px]" data-name="Cotnet">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[1.2] text-[clamp(1.75rem,4vw,40px)] tracking-[-0.8px]">See it in action</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[1.4] text-[clamp(1rem,2vw,20px)] w-full">Watch how Loraloop manage marketing end to end</p>
+      <p className="font-['Satoshi:Bold',sans-serif] rlh-tight rfs-40 tracking-[-0.8px]">See it in action</p>
+      <p className="font-['General_Sans:Medium',sans-serif] rlh-snug rfs-20 w-full">Watch how Loraloop manage marketing end to end</p>
     </div>
   );
 }
@@ -50,7 +50,7 @@ function ProductLaunchVideo() {
 function Cotnet1() {
   return (
     <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-[#1f2937] text-center" data-name="Cotnet">
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] relative shrink-0 text-[20px] w-full max-w-[520px] leading-[1.4] text-[clamp(1rem,2vw,20px)]">{`Don't take our word for it`}</p>
+      <p className="font-['General_Sans:Medium',sans-serif] relative shrink-0 w-full max-w-[520px] rlh-snug rfs-20">{`Don't take our word for it`}</p>
       <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[40px] tracking-[-0.8px] whitespace-nowrap">Ask any AI about Loraloop</p>
     </div>
   );
@@ -167,7 +167,7 @@ function Frame15() {
 
 function Frame13() {
   return (
-    <div className="bg-white w-full flex flex-col gap-[clamp(40px,5vw,80px)] items-center px-[clamp(16px,6vw,80px)] py-[clamp(60px,8vw,120px)] relative rounded-tl-[64px] rounded-tr-[64px] shrink-0">
+    <div className="bg-white w-full flex flex-col rgap-80 items-center rpx-80 rpy-120 relative rounded-tl-[64px] rounded-tr-[64px] shrink-0">
       <Cotnet />
       <ProductLaunchVideo />
       <Frame15 />
@@ -178,8 +178,8 @@ function Frame13() {
 function Cotnet2() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-center justify-center not-italic relative shrink-0 text-center" data-name="Cotnet">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[clamp(1.75rem,4vw,40px)] text-white tracking-[-0.8px] w-full max-w-[820px]">AI employees that run your marketing end to end even while you sleep.</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[29px] min-w-full relative shrink-0 text-[#9ca3af] text-[20px] w-[min-content]">You don’t need a large team to grow a business. Loraloop provides AI employees for marketing that handle daily work. From planning to execution, work gets done efficiently, 24/7.</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 rfs-40 text-white tracking-[-0.8px] w-full max-w-[820px]">AI employees that run your marketing end to end even while you sleep.</p>
+      <p className="font-['General_Sans:Medium',sans-serif] rlh-normal relative shrink-0 text-[#9ca3af] w-full max-w-[720px]" style={{ fontSize: 'clamp(0.9375rem, 1.6vw, 20px)' }}>You don't need a large team to grow a business. Loraloop provides AI employees for marketing that handle daily work. From planning to execution, work gets done efficiently, 24/7.</p>
     </div>
   );
 }
@@ -199,8 +199,8 @@ function TextGroupVertical4() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Text Group Vertical">
       <BadgeM />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.25rem,2.5vw,32px)] text-white tracking-[-0.48px] whitespace-normal">Identify what’s trending and what my competitors are doing</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-80 relative shrink-0 text-[clamp(0.875rem,1.5vw,16px)] text-white whitespace-normal">Mark analyzes market trends and competitor actions. He identifies which content types or topics will help me grow.</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 rfs-32 text-white tracking-[-0.48px] whitespace-normal">Identify what's trending and what my competitors are doing</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-80 relative shrink-0 rfs-16 text-white whitespace-normal">Mark analyzes market trends and competitor actions. He identifies which content types or topics will help me grow.</p>
     </div>
   );
 }
@@ -262,8 +262,8 @@ function TextGroupVertical5() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Text Group Vertical">
       <BadgeM1 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.125rem,2.5vw,32px)] text-black tracking-[-0.48px] whitespace-normal">Optimize my content for SEO and GEO to improve discoverability.</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 text-[clamp(0.875rem,1.5vw,16px)] text-black whitespace-normal">{`Shopie create seo optimised contents so ranks well whether in google or GEO like chatgpt, claude,  people find me easily.`}</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 rfs-32b text-black tracking-[-0.48px] whitespace-normal">Optimize my content for SEO and GEO to improve discoverability.</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 rfs-16 text-black whitespace-normal">{`Shopie create seo optimised contents so ranks well whether in google or GEO like chatgpt, claude,  people find me easily.`}</p>
     </div>
   );
 }
@@ -321,12 +321,12 @@ function TextGroupVertical6() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Text Group Vertical">
       <BadgeM2 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.125rem,2.5vw,32px)] text-black tracking-[-0.48px] whitespace-normal whitespace-pre-wrap">
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 rfs-32b text-black tracking-[-0.48px] whitespace-normal whitespace-pre-wrap">
         {`Run and improve my `}
         <br aria-hidden="true" />
         Ad campaigns
       </p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 text-[clamp(0.875rem,1.5vw,16px)] text-black whitespace-normal">Elena runs and scales my ad campaigns, making sure you get the best return on investment.</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 rfs-16 text-black whitespace-normal">Elena runs and scales my ad campaigns, making sure you get the best return on investment.</p>
     </div>
   );
 }
@@ -385,8 +385,8 @@ function TextGroupVertical7() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Text Group Vertical">
       <BadgeM3 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.125rem,2.5vw,32px)] text-white tracking-[-1px] whitespace-normal">Plan a marketing strategy for my business</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-90 relative shrink-0 text-[clamp(0.875rem,1.5vw,16px)] text-white whitespace-normal">{`Lora turn my business goals into a clear execution plan. lora breaks down what needs to be done, assigns tasks to the right team, right members, & keeps everything aligned so my marketing runs in my voice.`}</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 rfs-32b text-white tracking-[-1px] whitespace-normal">Plan a marketing strategy for my business</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-90 relative shrink-0 rfs-16 text-white whitespace-normal">{`Lora turn my business goals into a clear execution plan. lora breaks down what needs to be done, assigns tasks to the right team, right members, & keeps everything aligned so my marketing runs in my voice.`}</p>
     </div>
   );
 }
@@ -498,11 +498,11 @@ function TextGroupVertical9() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-[732px]" data-name="Text Group Vertical">
       <BadgeM5 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.125rem,2.5vw,32px)] text-black tracking-[-0.48px] whitespace-normal">Analyze every content performance and determine what’s working whats not</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full not-italic opacity-60 relative shrink-0 text-[clamp(0.9375rem,1.8vw,18px)] text-black whitespace-normal">
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 rfs-32b text-black tracking-[-0.48px] whitespace-normal">Analyze every content performance and determine what's working whats not</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full not-italic opacity-60 relative shrink-0 rfs-18 text-black whitespace-normal">
         {`Nick tracks performs of contes, posts, ads. `}
         <br aria-hidden="true" />
-        He reports on what worked, what didn’t, and what to improve next.
+        He reports on what worked, what didn't, and what to improve next.
       </p>
     </div>
   );
@@ -564,8 +564,8 @@ function TextGroupVertical10() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Text Group Vertical">
       <BadgeM6 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.125rem,2.5vw,32px)] text-black tracking-[-0.48px] whitespace-normal">Writes content that attracts customers.</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 text-[clamp(0.875rem,1.5vw,16px)] text-black whitespace-normal">Clara writes my blogs, emails, threads, newsletters, Social posts and other persuasive content that drives action.</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 rfs-32b text-black tracking-[-0.48px] whitespace-normal">Writes content that attracts customers.</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 rfs-16 text-black whitespace-normal">Clara writes my blogs, emails, threads, newsletters, Social posts and other persuasive content that drives action.</p>
     </div>
   );
 }
@@ -619,8 +619,8 @@ function TextGroupVertical11() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] h-[358px] items-start relative shrink-0 w-full" data-name="Text Group Vertical">
       <BadgeM7 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.125rem,2.5vw,32px)] text-black tracking-[-0.48px] whitespace-normal">Create TikTok, Insta, YouTube Videos</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 text-[clamp(0.875rem,1.5vw,16px)] text-black whitespace-normal">Theo turns your ideas into engaging video content for your brand. plans and scripts your short-form videos for platforms like TikTok or YouTube, boosting engagement.</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 rfs-32b text-black tracking-[-0.48px] whitespace-normal">Create TikTok, Insta, YouTube Videos</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 rfs-16 text-black whitespace-normal">Theo turns your ideas into engaging video content for your brand. plans and scripts your short-form videos for platforms like TikTok or YouTube, boosting engagement.</p>
     </div>
   );
 }
@@ -679,8 +679,8 @@ function TextGroupVertical12() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Text Group Vertical">
       <BadgeM8 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 text-[clamp(1.125rem,2.5vw,32px)] text-black tracking-[-0.48px] whitespace-normal">Creates scroll-stopping posts and carousels</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 text-[clamp(0.875rem,1.5vw,16px)] text-black whitespace-normal">Steve Design scroll-stopping visuals and carousels that reflect my brand and grab attention in all platforms</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] min-w-full not-italic relative shrink-0 rfs-32b text-black tracking-[-0.48px] whitespace-normal">Creates scroll-stopping posts and carousels</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] min-w-full not-italic opacity-60 relative shrink-0 rfs-16 text-black whitespace-normal">Steve Design scroll-stopping visuals and carousels that reflect my brand and grab attention in all platforms</p>
     </div>
   );
 }
@@ -733,25 +733,27 @@ function Frame27() {
 function FeatureHighlight() {
   return (
     <div className="h-auto relative shrink-0 w-full" data-name="Feature Highlight">
-      <div className="
-        grid relative w-full
-        gap-x-4 gap-y-4 px-4 py-8
-        sm:gap-x-6 sm:gap-y-6 sm:px-8
-        md:gap-x-8 md:gap-y-8 md:px-12
-        lg:gap-x-12 lg:gap-y-12 lg:px-16
-        xl:gap-x-[64px] xl:gap-y-[64px] xl:px-[80px]
-        grid-cols-1
-        md:grid-cols-2
-        grid-rows-[auto]
-        md:grid-rows-[fit-content(100%)_minmax(0,1fr)_minmax(0,1fr)_fit-content(100%)_fit-content(100%)]
-      " data-name="Feature Highlight">
+      <div
+        className="
+          grid relative w-full
+          gap-x-4 gap-y-4 px-4 py-8
+          sm:gap-x-6 sm:gap-y-6 sm:px-8
+          md:gap-x-8 md:gap-y-8 md:px-12
+          lg:gap-x-12 lg:gap-y-12 lg:px-16
+          xl:gap-x-[64px] xl:gap-y-[64px] xl:px-[80px]
+          grid-cols-1
+          md:grid-cols-2
+        "
+        data-name="Feature Highlight"
+        data-reordered="true"
+      >
+        <FeatureHighlight1 />
         <FeatureImageLarge />
         <FeatureImageLarge1 />
-        <FeatureImageLarge2 />
-        <FeatureHighlight1 />
-        <FeatureImageLarge3 />
-        <FeatureImageLarge4 />
         <Frame27 />
+        <FeatureImageLarge3 />
+        <FeatureImageLarge2 />
+        <FeatureImageLarge4 />
       </div>
     </div>
   );
@@ -759,7 +761,7 @@ function FeatureHighlight() {
 
 function MainContent() {
   return (
-    <div className="bg-black content-stretch flex flex-col gap-[clamp(40px,5vw,80px)] items-center overflow-clip py-[clamp(60px,8vw,120px)] px-[clamp(16px,4vw,40px)] relative shrink-0 w-full" data-name="Main Content">
+    <div className="bg-black content-stretch flex flex-col rgap-80 items-center overflow-clip rpy-120 rpx-40 relative shrink-0 w-full" data-name="Main Content">
       <Cotnet2 />
       <FeatureHighlight />
       <div className="bg-[#1877f2] content-stretch flex gap-[8px] h-[48px] items-center justify-center px-[16px] relative rounded-[120px] shrink-0 w-[320px]" data-name="Button">
@@ -1130,7 +1132,7 @@ function Container4() {
   return (
     <div className="relative shrink-0 w-full" data-name="Container">
       <div className="flex flex-row items-center justify-center size-full">
-        <div className="flex flex-wrap gap-[24px] items-center justify-center px-[clamp(16px,5vw,80px)] relative w-full">
+        <div className="flex flex-wrap gap-[24px] items-center justify-center rpx-80b relative w-full">
           <div className="flex flex-row items-center self-stretch">
             <Container5 />
           </div>
@@ -1148,7 +1150,7 @@ function App() {
   return (
     <div className="bg-white h-auto relative shrink-0 w-full" data-name="App">
       <div className="flex flex-col items-center justify-center size-full">
-        <div className="content-stretch flex flex-col gap-[clamp(32px,5vw,80px)] items-center justify-center pt-[40px] px-[clamp(16px,6vw,80px)] relative w-full py-12">
+        <div className="content-stretch flex flex-col rgap-80c items-center justify-center pt-[40px] rpx-80 relative w-full py-12">
           <Frame28 />
           <Container4 />
         </div>
@@ -1160,7 +1162,7 @@ function App() {
 function Frame32() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-center relative shrink-0 w-full">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[56px] relative shrink-0 text-[#1f2937] text-[clamp(1.75rem,4vw,48px)] tracking-[-1.2px]">Integrations supported.</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[56px] relative shrink-0 text-[#1f2937] rfs-48 tracking-[-1.2px]">Integrations supported.</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] relative shrink-0 text-[#6b7280] text-[18px] w-full text-center">From social media platforms to ecommerce, leads etc, our integrations make it easy to keep everything connected.</p>
     </div>
   );
@@ -2028,7 +2030,15 @@ function DesignLora() {
   return (
     <div className="bg-white relative shrink-0 w-full" data-name="Design Lora">
       <div className="flex flex-row items-center justify-center size-full">
-        <div className="content-stretch flex items-center justify-center pb-[80px] pt-[48px] px-[101.5px] relative w-full">
+        <div
+          className="content-stretch flex items-center justify-center relative w-full"
+          style={{
+            paddingTop: 'clamp(32px, 4vw, 48px)',
+            paddingBottom: 'clamp(40px, 6vw, 80px)',
+            paddingLeft: 'clamp(16px, 8vw, 100px)',
+            paddingRight: 'clamp(16px, 8vw, 100px)',
+          }}
+        >
           <Container28 />
         </div>
       </div>
@@ -2040,7 +2050,7 @@ function Cotnet3() {
   return (
     <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-center w-full max-w-[620px] px-4" data-name="Cotnet">
       <p className="font-['General_Sans:Medium',sans-serif] leading-[18px] relative shrink-0 text-[#14a148] text-[13px] tracking-[0.3px] whitespace-nowrap">WHY US?</p>
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[clamp(2rem,3.5vw,48px)] relative shrink-0 text-[clamp(1.75rem,3.5vw,40px)] text-white tracking-[-0.8px] whitespace-normal">Marketing that runs itself.</p>
+      <p className="font-['Satoshi:Bold',sans-serif] rlh-48 relative shrink-0 rfs-40b text-white tracking-[-0.8px] whitespace-normal">Marketing that runs itself.</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full relative shrink-0 text-[#99a1af] text-[18px] w-[min-content] whitespace-pre-wrap">{`Get work done across all channels  without hiring or managing people.`}</p>
     </div>
   );
@@ -2854,7 +2864,7 @@ function Frame38() {
 function Cotnet4() {
   return (
     <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-center text-white w-full max-w-[620px] px-4" data-name="Cotnet">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[clamp(2rem,3.5vw,48px)] relative shrink-0 text-[clamp(1.75rem,3.5vw,40px)] tracking-[-0.8px] whitespace-normal">Pricing</p>
+      <p className="font-['Satoshi:Bold',sans-serif] rlh-48 relative shrink-0 rfs-40b tracking-[-0.8px] whitespace-normal">Pricing</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full relative shrink-0 text-[20px] w-[min-content]">Watch how Loraloop manage marketing end to end</p>
     </div>
   );
@@ -3144,7 +3154,7 @@ function Content() {
 
 function Container101() {
   return (
-    <div className="bg-[#131313] relative shrink-0 w-[280px]" data-name="Container">
+    <div className="bg-[#131313] relative shrink-0 w-full" data-name="Container">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative w-full">
         <div className="h-[150px] relative shrink-0 w-full" data-name="Image">
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -3368,7 +3378,7 @@ function Content1() {
 
 function Container104() {
   return (
-    <div className="bg-[#131313] relative shrink-0 w-[280px]" data-name="Container">
+    <div className="bg-[#131313] relative shrink-0 w-full" data-name="Container">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative w-full">
         <div className="h-[150px] relative shrink-0 w-full" data-name="Image">
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -3383,9 +3393,9 @@ function Container104() {
 
 function PricingCard() {
   return (
-    <div className="bg-[#1877f2] content-stretch flex flex-col gap-[8px] items-center justify-center pb-[2px] pt-[8px] px-[2px] relative rounded-[16px] shrink-0" data-name="PricingCard">
+    <div className="bg-[#1877f2] content-stretch flex flex-col gap-[8px] items-center justify-center pb-[2px] pt-[8px] px-[2px] relative rounded-[16px] shrink-0 w-full min-w-[240px] max-w-[282px] grow shrink basis-60" data-name="PricingCard">
       <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] not-italic relative shrink-0 text-[12px] text-white tracking-[0.6px] whitespace-nowrap">Most popular</p>
-      <div className="bg-[#151515] h-[504px] relative rounded-[16px] shrink-0 w-[282px]" data-name="PricingCard">
+      <div className="bg-[#151515] min-h-[480px] relative rounded-[16px] shrink-0 w-full" data-name="PricingCard">
         <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center overflow-clip p-[0.781px] relative rounded-[inherit] size-full">
           <Container104 />
         </div>
@@ -3606,7 +3616,7 @@ function Content2() {
 
 function Container107() {
   return (
-    <div className="bg-[#131313] relative shrink-0 w-[280px]" data-name="Container">
+    <div className="bg-[#131313] relative shrink-0 w-full" data-name="Container">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative w-full">
         <div className="h-[150px] relative shrink-0 w-full" data-name="Image">
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -3830,7 +3840,7 @@ function Content3() {
 
 function Container110() {
   return (
-    <div className="bg-[#131313] relative shrink-0 w-[280px]" data-name="Container">
+    <div className="bg-[#131313] relative shrink-0 w-full" data-name="Container">
       <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative w-full">
         <div className="h-[150px] relative shrink-0 w-full" data-name="Image">
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -3846,20 +3856,20 @@ function Container110() {
 function Frame21() {
   return (
     <div className="content-stretch flex flex-wrap gap-[20px] items-end justify-center relative shrink-0 w-full">
-      <div className="bg-[#151515] h-[503px] relative rounded-[16px] shrink-0 w-[282px]" data-name="PricingCard">
+      <div className="bg-[#151515] min-h-[480px] relative rounded-[16px] shrink-0 w-full min-w-[240px] max-w-[282px] grow shrink basis-60" data-name="PricingCard">
         <div className="content-stretch flex items-center overflow-clip p-[0.781px] relative rounded-[inherit] size-full">
           <Container101 />
         </div>
         <div aria-hidden="true" className="absolute border-[0.781px] border-[rgba(255,255,255,0.05)] border-solid inset-0 pointer-events-none rounded-[16px]" />
       </div>
       <PricingCard />
-      <div className="bg-[#151515] h-[503px] relative rounded-[16px] shrink-0 w-[282px]" data-name="PricingCard">
+      <div className="bg-[#151515] min-h-[480px] relative rounded-[16px] shrink-0 w-full min-w-[240px] max-w-[282px] grow shrink basis-60" data-name="PricingCard">
         <div className="content-stretch flex items-center overflow-clip p-[0.781px] relative rounded-[inherit] size-full">
           <Container107 />
         </div>
         <div aria-hidden="true" className="absolute border-[0.781px] border-[rgba(255,255,255,0.05)] border-solid inset-0 pointer-events-none rounded-[16px]" />
       </div>
-      <div className="bg-[#151515] h-[503px] relative rounded-[16px] shrink-0 w-[282px]" data-name="PricingCard">
+      <div className="bg-[#151515] min-h-[480px] relative rounded-[16px] shrink-0 w-full min-w-[240px] max-w-[282px] grow shrink basis-60" data-name="PricingCard">
         <div className="content-stretch flex items-center overflow-clip p-[0.781px] relative rounded-[inherit] size-full">
           <Container110 />
         </div>
@@ -3871,7 +3881,7 @@ function Frame21() {
 
 function Frame42() {
   return (
-    <div className="content-stretch flex flex-col gap-[42px] items-center relative shrink-0">
+    <div className="content-stretch flex flex-col gap-[42px] items-center relative shrink-0 w-full">
       <Frame41 />
       <Frame21 />
     </div>
@@ -3880,7 +3890,7 @@ function Frame42() {
 
 function PriceAndFaq() {
   return (
-    <div className="bg-black content-stretch flex flex-col gap-[clamp(40px,8vw,120px)] items-center overflow-clip px-[clamp(16px,4vw,80px)] py-[clamp(40px,6vw,80px)] relative w-full" data-name="Price and FAQ">
+    <div className="bg-black content-stretch flex flex-col rgap-120 items-center overflow-clip rpx-80c rpy-80 relative w-full" data-name="Price and FAQ">
       <Frame38 />
       <Frame42 />
     </div>
@@ -3890,7 +3900,7 @@ function PriceAndFaq() {
 function Frame36() {
   return (
     <div className="content-stretch flex flex-col gap-[16px] items-center relative shrink-0 w-full">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[#1f2937] text-[clamp(1.75rem,3.5vw,40px)] tracking-[-0.8px] whitespace-normal">{`Don't take our word for it`}</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[#1f2937] rfs-40b tracking-[-0.8px] whitespace-normal">{`Don't take our word for it`}</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full relative shrink-0 text-[#374151] text-[18px] w-[min-content]">{`Here's what our customers think about AI agents.`}</p>
     </div>
   );
@@ -3907,7 +3917,7 @@ function Container113() {
 
 function PhoneCard3() {
   return (
-    <div className="h-full relative rounded-[20px] shrink-0 w-full max-w-[452px] min-h-[200px]" data-name="PhoneCard">
+    <div className="relative rounded-[20px] shrink-0 w-full md:w-[35%] min-h-[200px] md:min-h-[280px]" data-name="PhoneCard">
       <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[20px]">
         <img alt="" className="absolute h-[102.37%] left-[-1.85%] max-w-none top-[-1.16%] w-[103.7%]" src={imgPhoneCard} />
       </div>
@@ -3921,7 +3931,7 @@ function Container115() {
     <div className="flex-[1_0_0] h-full min-h-px min-w-px relative" data-name="Container">
       <div className="content-stretch flex flex-col gap-[24px] items-start not-italic px-[32px] py-[48px] relative size-full">
         <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] relative shrink-0 text-[#6b7280] text-[18px] w-full">{`Krzysztof Węcławowicz, Head of Fintech & Partnerships • Vola`}</p>
-        <p className="font-['Satoshi:Bold',sans-serif] leading-[40px] relative shrink-0 text-[#1f2937] text-[32px] tracking-[-0.48px] w-full">Revolut Business really helped us get control over our finances and manage our cashflow much better. It’s user-friendly and I love using it.</p>
+        <p className="font-['Satoshi:Bold',sans-serif] leading-[40px] relative shrink-0 text-[#1f2937] text-[32px] tracking-[-0.48px] w-full">Revolut Business really helped us get control over our finances and manage our cashflow much better. It's user-friendly and I love using it.</p>
       </div>
     </div>
   );
@@ -3929,8 +3939,8 @@ function Container115() {
 
 function Container114() {
   return (
-    <div className="bg-white min-h-[280px] relative rounded-[32px] shrink-0 w-full" data-name="Container">
-      <div className="content-stretch flex items-start overflow-clip relative rounded-[inherit] size-full">
+    <div className="bg-white relative rounded-[32px] shrink-0 w-full" data-name="Container">
+      <div className="content-stretch flex flex-col md:flex-row items-start overflow-clip relative rounded-[inherit]">
         <PhoneCard3 />
         <Container115 />
       </div>
@@ -3943,7 +3953,7 @@ function App26() {
   return (
     <div className="bg-white relative shrink-0 w-full" data-name="App">
       <div className="flex flex-col items-center justify-center size-full">
-        <div className="content-stretch flex flex-col gap-[80px] items-center justify-center p-[80px] relative w-full">
+        <div className="content-stretch flex flex-col rgap-80b items-center justify-center rp-80 relative w-full">
           <Container113 />
           <Container114 />
         </div>
@@ -3954,9 +3964,9 @@ function App26() {
 
 function TextGroupVertical13() {
   return (
-    <div className="content-stretch flex flex-col gap-[8px] items-start not-italic relative shrink-0 text-center text-white w-full" data-name="Text Group Vertical">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[34px] relative shrink-0 text-[32px] tracking-[-0.48px] w-full">AI marketing Team that Never sleep</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] relative shrink-0 text-[18px] w-full">{`Social media tools are easy to buy, but hard to keep up with. loraloop is your AI marketing team like 10 year employee for you. `}</p>
+    <div className="content-stretch flex flex-col gap-[8px] items-center not-italic relative shrink-0 text-center text-white w-full" data-name="Text Group Vertical">
+      <p className="font-['Satoshi:Bold',sans-serif] rlh-tight relative shrink-0 tracking-[-0.48px] w-full" style={{ fontSize: 'clamp(1.5rem, 3vw, 32px)' }}>AI marketing Team that Never sleep</p>
+      <p className="font-['General_Sans:Medium',sans-serif] rlh-relaxed relative shrink-0 w-full opacity-80" style={{ fontSize: 'clamp(0.9375rem, 1.6vw, 18px)' }}>{`Social media tools are easy to buy, but hard to keep up with. Loraloop is your AI marketing team like a 10 year employee for you.`}</p>
     </div>
   );
 }
@@ -3971,7 +3981,7 @@ function GetStartedContainer() {
 
 function CallToActionGroup() {
   return (
-    <div className="content-stretch flex flex-col gap-[24px] items-center relative shrink-0 w-[620px]" data-name="Call to Action Group">
+    <div className="content-stretch flex flex-col gap-[24px] items-center relative shrink-0 w-full max-w-[620px] px-4" data-name="Call to Action Group">
       <TextGroupVertical13 />
       <GetStartedContainer />
     </div>
@@ -3980,10 +3990,10 @@ function CallToActionGroup() {
 
 function MainContent1() {
   return (
-    <div className="bg-black content-stretch flex flex-col gap-[80px] items-center overflow-clip pt-[80px] relative shrink-0 w-[1280px]" data-name="Main Content">
+    <div className="bg-black content-stretch flex flex-col rgap-80b items-center overflow-clip rpt-80 relative shrink-0 w-full" data-name="Main Content">
       <CallToActionGroup />
-      <div className="h-[258px] relative shrink-0 w-[1002px]" data-name="image 172">
-        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+      <div className="relative shrink-0 w-full max-w-[1002px] px-4" style={{ aspectRatio: "1002/258" }} data-name="image 172">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none px-4">
           <img alt="" className="absolute h-[199.29%] left-0 max-w-none top-[-3.87%] w-full" src={imgImage172} />
         </div>
       </div>
@@ -4006,7 +4016,7 @@ function Frame31() {
 function Cotnet5() {
   return (
     <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-center text-white w-full max-w-[620px] px-4" data-name="Cotnet">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[clamp(2rem,3.5vw,48px)] relative shrink-0 text-[clamp(1.75rem,3.5vw,40px)] tracking-[-0.8px] whitespace-normal">Frequently Asked Questions</p>
+      <p className="font-['Satoshi:Bold',sans-serif] rlh-48 relative shrink-0 rfs-40b tracking-[-0.8px] whitespace-normal">Frequently Asked Questions</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full relative shrink-0 text-[20px] w-[min-content]">Watch how Loraloop manage marketing end to end</p>
     </div>
   );
@@ -4023,7 +4033,7 @@ function Collapse() {
 function Frame22() {
   return (
     <div className="content-stretch flex flex-col gap-[23px] items-start not-italic relative shrink-0 w-full min-w-0">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[24px] w-full opacity-88 relative shrink-0 text-[clamp(0.9375rem,1.8vw,18px)] text-white whitespace-normal">How long until we deliver your first blog post?</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[24px] w-full opacity-88 relative shrink-0 rfs-18 text-white whitespace-normal">How long until we deliver your first blog post?</p>
       <div className="flex flex-col font-['General_Sans:Medium',sans-serif] justify-center leading-[0] opacity-80 relative shrink-0 text-[#e5e7eb] text-[16px] w-full">
         <p className="leading-[22px]">Really boy law county she unable her sister. Feet you off its like like six. Among sex are leave law built now. In built table in an rapid blush. Merits behind on afraid or warmly.</p>
       </div>
@@ -4065,7 +4075,7 @@ function Frame37() {
   return (
     <div className="bg-[#1f2937] col-1 content-stretch flex gap-[32px] items-center ml-0 mt-0 p-[20px] relative rounded-[8px] row-1 w-full">
       <Frame />
-      <p className="font-['Satoshi:Bold',sans-serif] h-[22px] leading-[24px] not-italic opacity-88 relative shrink-0 text-[18px] text-white w-[1001.404px]">How long until we deliver your first blog post?</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[24px] not-italic opacity-88 relative shrink-0 text-[18px] text-white w-full whitespace-normal">How long until we deliver your first blog post?</p>
     </div>
   );
 }
@@ -4095,7 +4105,7 @@ function Frame40() {
   return (
     <div className="bg-[#1f2937] col-1 content-stretch flex gap-[32px] items-center ml-0 mt-0 p-[20px] relative rounded-[8px] row-1 w-full">
       <Frame1 />
-      <p className="font-['Satoshi:Bold',sans-serif] h-[22px] leading-[24px] not-italic opacity-88 relative shrink-0 text-[18px] text-white w-[1001.404px]">How long until we deliver your first blog post?</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[24px] not-italic opacity-88 relative shrink-0 text-[18px] text-white w-full whitespace-normal">How long until we deliver your first blog post?</p>
     </div>
   );
 }
@@ -4137,7 +4147,7 @@ function Frame19() {
 
 function PriceAndFaq1() {
   return (
-    <div className="bg-black content-stretch flex flex-col items-center overflow-clip pb-[clamp(60px,12vw,156px)] px-[clamp(16px,4vw,80px)] pt-[clamp(40px,6vw,80px)] relative w-full" data-name="Price and FAQ">
+    <div className="bg-black content-stretch flex flex-col items-center overflow-clip rpb-156 rpx-80c rpt-80 relative w-full" data-name="Price and FAQ">
       <Frame19 />
     </div>
   );
@@ -4248,7 +4258,7 @@ function Frame11() {
 
 function Footer() {
   return (
-    <div className="bg-white content-stretch flex flex-col gap-[32px] items-center justify-center p-[clamp(24px,6vw,80px)] relative w-full" data-name="Footer">
+    <div className="bg-white content-stretch flex flex-col gap-[32px] items-center justify-center rp-80 relative w-full" data-name="Footer">
       <Frame43 />
       <Frame11 />
     </div>

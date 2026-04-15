@@ -103,22 +103,22 @@ export default function IntroSection() {
       data-name="Intro Section"
     >
       {/* ── Hero text block ── */}
-      <div className="relative z-10 flex flex-col items-center justify-center text-center px-4 pt-[clamp(80px,12vh,180px)] pb-[clamp(220px,28vw,290px)]">
+      <div className="relative z-10 flex flex-col items-center justify-center text-center px-4 rpt-180 rpb-290">
         {/* Heading */}
         <div
           className="font-['Satoshi:Black',sans-serif] tracking-[-0.03em] text-white leading-[1.12] w-full max-w-[900px]"
           data-name="Text Group Vertical"
         >
-          <p className="text-[clamp(2.25rem,5.8vw,68px)]">
+          <p className="rfs-68">
             <span>Meet </span>
             <span className="text-[#14a148]">Lora</span>
           </p>
-          <p className="text-[clamp(2.25rem,5.8vw,68px)]">your Autonomous</p>
-          <p className="text-[clamp(2.25rem,5.8vw,68px)] text-[#14a148]">AI Marketing Team</p>
+          <p className="rfs-68">your Autonomous</p>
+          <p className="rfs-68 text-[#14a148]">AI Marketing Team</p>
         </div>
 
         {/* Sub-text */}
-        <p className="mt-4 font-['General_Sans:Medium',sans-serif] leading-[1.5] text-[#9ca3af] text-[clamp(0.9375rem,1.6vw,20px)] max-w-[680px] w-full">
+        <p className="mt-4 font-['General_Sans:Medium',sans-serif] rlh-normal text-[#9ca3af] rfs-20b max-w-[680px] w-full">
           An AI agents work as a team that plans content, creates, publishes, tracks performance,
           manages ads &amp; keeps improving itself on autopilot —
           your 24/7 marketing team that never sleeps.

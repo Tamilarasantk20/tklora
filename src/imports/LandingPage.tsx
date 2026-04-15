@@ -1,3 +1,4 @@
+import { useState } from "react";
 import svgPaths from "./svg-fpdqxzl35e";
 import imgImage168 from "figma:asset/dbeb2eb70d23fd0ba6a1408bdaa79f59657dc958.png";
 import imgBannerImageSideRight from "figma:asset/62bd3bf9f5ad3a92db4d110679abb47a4004ccbe.png";
@@ -6,7 +7,7 @@ import imgImage136 from "figma:asset/81459e21086bbb45f043de724414eb6c6a228454.pn
 import imgGeminiGeneratedImageBewxcwbewxcwbewx6 from "figma:asset/a6c396695db2f4867d2b2cf94c4c4013fb4aa21a.png";
 import imgImage131 from "figma:asset/cf31e812b350d794878316732de9dc42863611d4.png";
 import imgImage133 from "figma:asset/18110a4df5acac34f23ec4990a55463713d90bef.png";
-import imgFrame1171277025 from "figma:asset/0d142d69e64305dece4723fb8fe9a1f9e8ae8d26.png";
+import imgProductLaunchVideo from "../assets/product-launch-video.png";
 import imgImage154 from "figma:asset/4ca5d23b138eceb6ffd00947b5ea1991b7a2678a.png";
 import imgImage155 from "figma:asset/6f9e851061034196060606283f0f5c6f664e7d42.png";
 import imgImage156 from "figma:asset/72ee0c7d47bda910cca59fa484d03b9bb78885a3.png";
@@ -16,10 +17,17 @@ import imgFeatureImageLarge1 from "figma:asset/fd0182baaee7bd791ece41153b51bc8d9
 import imgFeatureImageSmall1 from "figma:asset/2ede8e04425e852843b64720e2e6023d1ed754cb.png";
 import imgFeatureImageLarge2 from "figma:asset/7fb2500498e958c7df0abf6b0bb8673d257dbae0.png";
 import imgImage from "figma:asset/f053ba404d6494c8dc33306c55f94bfec50ce84c.png";
-import imgPhoneCard from "figma:asset/45e8d78c13932b6c45624787937f5e0eb7a23a2b.png";
 import imgImage172 from "figma:asset/a091e0e97bb7d939c455df7635918b4c8c69a7b8.png";
 import { imgColor } from "./svg-amwoo";
 import IntroSection from "./IntroSection";
+import { AppCardIntegrationGrid, DesignLoraIntegrationStrips } from "./IntegrationShowcase";
+import CustomersSection from "./CustomersSection";
+import {
+  BillingProvider,
+  BillingSegmenter,
+  ProTierPricingColumn,
+  TierPricingColumn,
+} from "./PricingBilling";
 
 
 function Cotnet() {
@@ -34,7 +42,11 @@ function Cotnet() {
 function Frame17() {
   return (
     <div className="relative rounded-[30px] w-full overflow-hidden" style={{ aspectRatio: "1115/617" }}>
-      <img alt="" className="absolute inset-0 w-full h-full object-cover pointer-events-none rounded-[30px]" src={imgFrame1171277025} />
+      <img
+        alt="Loraloop product demo"
+        className="absolute inset-0 w-full h-full object-cover pointer-events-none rounded-[30px]"
+        src={imgProductLaunchVideo}
+      />
     </div>
   );
 }
@@ -49,9 +61,14 @@ function ProductLaunchVideo() {
 
 function Cotnet1() {
   return (
-    <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-[#1f2937] text-center" data-name="Cotnet">
+    <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-[#1f2937] text-center px-2 w-full max-w-[640px]" data-name="Cotnet">
       <p className="font-['General_Sans:Medium',sans-serif] relative shrink-0 w-full max-w-[520px] rlh-snug rfs-20">{`Don't take our word for it`}</p>
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[40px] tracking-[-0.8px] whitespace-nowrap">Ask any AI about Loraloop</p>
+      <p
+        className="font-['Satoshi:Bold',sans-serif] tracking-[-0.8px] w-full text-balance"
+        style={{ fontSize: "clamp(1.5rem, 5vw, 2.5rem)", lineHeight: 1.15 }}
+      >
+        Ask any AI about Loraloop
+      </p>
     </div>
   );
 }
@@ -158,7 +175,7 @@ function Container() {
 
 function Frame15() {
   return (
-    <div className="content-stretch flex flex-col gap-[48px] items-center relative shrink-0">
+    <div className="content-stretch flex w-full min-w-0 max-w-[1100px] flex-col gap-8 sm:gap-12 lg:gap-[48px] items-center relative shrink-0 px-4 sm:px-6">
       <Cotnet1 />
       <Container />
     </div>
@@ -167,7 +184,7 @@ function Frame15() {
 
 function Frame13() {
   return (
-    <div className="bg-white w-full flex flex-col rgap-80 items-center rpx-80 rpy-120 relative rounded-tl-[64px] rounded-tr-[64px] shrink-0">
+    <div className="bg-white w-full min-w-0 flex flex-col rgap-80 items-center rpx-80 rpy-120 relative rounded-t-[32px] sm:rounded-t-[48px] lg:rounded-tl-[64px] lg:rounded-tr-[64px] shrink-0 overflow-x-clip">
       <Cotnet />
       <ProductLaunchVideo />
       <Frame15 />
@@ -177,8 +194,10 @@ function Frame13() {
 
 function Cotnet2() {
   return (
-    <div className="content-stretch flex flex-col gap-[16px] items-center justify-center not-italic relative shrink-0 text-center" data-name="Cotnet">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 rfs-40 text-white tracking-[-0.8px] w-full max-w-[820px]">AI employees that run your marketing end to end even while you sleep.</p>
+    <div className="content-stretch flex flex-col gap-[16px] items-center justify-center not-italic relative shrink-0 text-center px-4 w-full min-w-0" data-name="Cotnet">
+      <p className="font-['Satoshi:Bold',sans-serif] relative shrink-0 rfs-40 text-white tracking-[-0.8px] w-full max-w-[820px] text-balance rlh-tight">
+        AI employees that run your marketing end to end even while you sleep.
+      </p>
       <p className="font-['General_Sans:Medium',sans-serif] rlh-normal relative shrink-0 text-[#9ca3af] w-full max-w-[720px]" style={{ fontSize: 'clamp(0.9375rem, 1.6vw, 20px)' }}>You don't need a large team to grow a business. Loraloop provides AI employees for marketing that handle daily work. From planning to execution, work gets done efficiently, 24/7.</p>
     </div>
   );
@@ -761,11 +780,14 @@ function FeatureHighlight() {
 
 function MainContent() {
   return (
-    <div className="bg-black content-stretch flex flex-col rgap-80 items-center overflow-clip rpy-120 rpx-40 relative shrink-0 w-full" data-name="Main Content">
+    <div className="bg-black content-stretch flex flex-col rgap-80 items-center overflow-x-clip overflow-y-visible rpy-120 rpx-80c relative shrink-0 w-full min-w-0" data-name="Main Content">
       <Cotnet2 />
       <FeatureHighlight />
-      <div className="bg-[#1877f2] content-stretch flex gap-[8px] h-[48px] items-center justify-center px-[16px] relative rounded-[120px] shrink-0 w-[320px]" data-name="Button">
-        <p className="font-['General_Sans:Semibold',sans-serif] leading-[28px] not-italic relative shrink-0 text-[18px] text-white whitespace-nowrap">Get Start</p>
+      <div
+        className="bg-[#1877f2] content-stretch flex gap-[8px] min-h-[48px] w-full max-w-[320px] items-center justify-center px-[16px] relative rounded-[120px] shrink-0 mx-4 sm:mx-0"
+        data-name="Button"
+      >
+        <p className="font-['General_Sans:Semibold',sans-serif] leading-[28px] not-italic relative shrink-0 text-[16px] sm:text-[18px] text-white text-center">Get Start</p>
       </div>
     </div>
   );
@@ -791,19 +813,32 @@ function Frame14() {
 
 function Frame29() {
   return (
-    <div className="content-stretch flex flex-col gap-[16px] items-center justify-center relative shrink-0 w-full">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[#1f2937] text-[40px] tracking-[-0.8px] w-full">The AI Employees that actually does stuff.</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] relative shrink-0 text-[#374151] text-[18px] w-full">Loraloop plans your marketing, creates your content, and runs campaigns before you even wake up.</p>
+    <div className="content-stretch flex flex-col gap-4 items-center justify-center relative shrink-0 w-full">
+      <h2
+        id="how-it-works-heading"
+        className="font-['Satoshi:Bold',sans-serif] text-[#111827] tracking-[-0.8px] w-full text-balance px-1"
+        style={{ fontSize: "clamp(1.625rem, 4.2vw, 2.5rem)", lineHeight: 1.2 }}
+      >
+        The AI Employees that actually does stuff.
+      </h2>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[1.55] text-[#4b5563] text-[16px] sm:text-[17px] w-full max-w-[540px]">
+        Loraloop plans your marketing, creates your content, and runs campaigns before you even wake up.
+      </p>
     </div>
   );
 }
 
 function Frame28() {
   return (
-    <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic text-center w-full max-w-[520px]">
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[18px] relative shrink-0 text-[#14a148] text-[13px] tracking-[0.3px] w-full">HOW IT WORKS</p>
+    <section
+      className="content-stretch flex flex-col gap-3 sm:gap-4 items-center justify-center not-italic text-center w-full max-w-[720px] mx-auto px-4"
+      aria-labelledby="how-it-works-heading"
+    >
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[18px] text-[#14a148] text-[13px] tracking-[0.3px] uppercase w-full">
+        HOW IT WORKS
+      </p>
       <Frame29 />
-    </div>
+    </section>
   );
 }
 
@@ -813,35 +848,37 @@ function Container7() {
 
 function WebsiteLinkContainer() {
   return (
-    <div className="bg-[#f9fafc] content-stretch flex items-center px-[19.355px] py-[12px] relative rounded-[20px] shrink-0 w-[335px]" data-name="Website Link Container">
+    <div
+      className="bg-[#f9fafc] content-stretch flex items-center px-[19px] py-[12px] relative rounded-[20px] shrink-0 w-full max-w-[300px]"
+      data-name="Website Link Container"
+    >
       <div aria-hidden="true" className="absolute border-[#e5e7eb] border-[0.806px] border-solid inset-[-0.806px] pointer-events-none rounded-[20.806px]" />
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[17.742px] not-italic relative shrink-0 text-[#9ca3af] text-[12.903px] whitespace-nowrap">yourwebsite.com</p>
-    </div>
-  );
-}
-
-function Frame30() {
-  return (
-    <div className="-translate-y-1/2 absolute content-stretch flex flex-col items-start left-[15.17px] top-[calc(50%+20.02px)] w-[335.484px]">
-      <WebsiteLinkContainer />
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[17.742px] not-italic relative shrink-0 text-[#9ca3af] text-[12.903px] whitespace-nowrap truncate">
+        yourwebsite.com
+      </p>
     </div>
   );
 }
 
 function Container6() {
   return (
-    <div className="bg-white h-[224px] overflow-clip relative rounded-[48px] shadow-[0px_1px_3px_0px_rgba(0,0,0,0.1),0px_1px_2px_-1px_rgba(0,0,0,0.1)] shrink-0 w-full" data-name="Container">
+    <div
+      className="bg-white min-h-[200px] overflow-visible relative rounded-[48px] shadow-[0px_1px_3px_0px_rgba(0,0,0,0.1),0px_1px_2px_-1px_rgba(0,0,0,0.1)] shrink-0 w-full flex flex-col items-center pt-8 pb-8 px-5"
+      data-name="Container"
+    >
       <Container7 />
-      <Frame30 />
-      <p className="absolute font-['Satoshi:Bold',sans-serif] leading-[24px] left-[calc(50%-80px)] not-italic text-[#1f2937] text-[16px] top-[68px] whitespace-nowrap">Enter Your Website</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[24px] not-italic text-[#1f2937] text-[16px] text-center mt-2">Enter Your Website</p>
+      <div className="mt-6 w-full flex justify-center">
+        <WebsiteLinkContainer />
+      </div>
     </div>
   );
 }
 
 function PhoneCard() {
   return (
-    <div className="bg-[#badaff] relative shrink-0 w-full" data-name="PhoneCard">
-      <div className="content-stretch flex flex-col items-start px-[32px] py-[16px] relative w-full">
+    <div className="bg-[#E0EDFF] relative w-full flex flex-col" data-name="PhoneCard">
+      <div className="flex flex-col items-center justify-center px-5 py-7 w-full min-h-[220px]">
         <Container6 />
       </div>
     </div>
@@ -869,13 +906,11 @@ function Container9() {
 
 function Container8() {
   return (
-    <div className="flex-[1_0_0] min-h-px min-w-px relative w-full" data-name="Container">
-      <div className="content-stretch flex flex-col gap-[12px] items-start px-[32px] py-[24px] relative size-full">
+    <div className="relative w-full flex-1 flex flex-col" data-name="Container">
+      <div className="content-stretch flex flex-col gap-3 items-start px-6 sm:px-8 py-7 w-full">
         <Container9 />
-        <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] not-italic relative shrink-0 text-[#6b7280] text-[16px] w-full">
-          Drop your website URL
-          <br aria-hidden="true" />
-          Lora will create your data brand guidelines, target audience, goals and more.
+        <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] text-[#6b7280] text-[15px] sm:text-[16px] w-full">
+          Drop your website URL. Lora will create your data brand guidelines, target audience, goals and more.
         </p>
       </div>
     </div>
@@ -884,44 +919,30 @@ function Container8() {
 
 function Container5() {
   return (
-    <div className="bg-white h-full relative rounded-[24px] shrink-0 w-full max-w-[357px]" data-name="Container">
-      <div className="content-stretch flex flex-col items-start overflow-clip relative rounded-[inherit] size-full">
-        <PhoneCard />
-        <Container8 />
-      </div>
-      <div aria-hidden="true" className="absolute border border-[#e5e7eb] border-solid inset-[-1px] pointer-events-none rounded-[25px] shadow-[0px_1px_2px_-1px_rgba(0,0,0,0.1),0px_1px_3px_0px_rgba(0,0,0,0.1)]" />
-    </div>
-  );
-}
-
-function More() {
-  return (
-    <div className="bg-[#a5cfff] content-stretch flex flex-col items-center justify-center p-[8px] relative rounded-[12px] shrink-0" data-name="More">
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[18px] not-italic relative shrink-0 text-[#0d3d7a] text-[14px] whitespace-nowrap">{`& More`}</p>
-    </div>
+    <article
+      className="bg-white flex flex-col rounded-[24px] border border-[#e5e7eb] shadow-[0_1px_3px_rgba(0,0,0,0.06)] overflow-hidden w-full max-w-[380px] h-full"
+      data-name="How it works — step 1"
+    >
+      <PhoneCard />
+      <Container8 />
+    </article>
   );
 }
 
 function Container12() {
   return (
-    <div className="content-center flex flex-wrap gap-[12px] h-[140px] items-center justify-center relative shrink-0 w-full" data-name="Container">
-      <div className="shrink-0 size-[40px]" data-name="Logos" />
-      <div className="shrink-0 size-[40px]" data-name="Logos" />
-      <div className="shrink-0 size-[40px]" data-name="Logos" />
-      <div className="shrink-0 size-[40px]" data-name="Logos" />
-      <div className="shrink-0 size-[40px]" data-name="Logos" />
-      <div className="shrink-0 size-[40px]" data-name="Logos" />
-      <div className="shrink-0 size-[40px]" data-name="Logos" />
-      <div className="shrink-0 size-[40px]" data-name="Logos" />
-      <More />
+    <div className="content-center flex flex-wrap gap-3 min-h-0 items-center justify-center relative shrink-0 w-full py-1" data-name="Container">
+      <AppCardIntegrationGrid />
     </div>
   );
 }
 
 function Container11() {
   return (
-    <div className="content-stretch flex flex-col gap-[24px] h-[188px] items-center justify-center relative shrink-0 w-full" data-name="Container">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[24px] not-italic relative shrink-0 text-[#0d3d7a] text-[16px] whitespace-nowrap">AI Team Manage Marketing</p>
+    <div className="content-stretch flex flex-col gap-[20px] min-h-0 items-center justify-center relative shrink-0 w-full py-2" data-name="Container">
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[24px] not-italic relative shrink-0 text-[#0d3d7a] text-[16px] text-center px-1">
+        AI Team Manage Marketing
+      </p>
       <Container12 />
     </div>
   );
@@ -929,8 +950,8 @@ function Container11() {
 
 function PhoneCard1() {
   return (
-    <div className="bg-[#badaff] relative shrink-0 w-full" data-name="PhoneCard">
-      <div className="content-stretch flex flex-col items-start px-[32px] py-[34px] relative w-full">
+    <div className="bg-[#E0EDFF] relative w-full flex flex-col" data-name="PhoneCard">
+      <div className="flex flex-col items-center justify-center px-4 py-8 w-full min-h-[260px]">
         <Container11 />
       </div>
     </div>
@@ -951,19 +972,19 @@ function Container14() {
   return (
     <div className="content-stretch flex gap-[12px] h-[28px] items-center relative shrink-0 w-full" data-name="Container">
       <Text1 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[28px] not-italic relative shrink-0 text-[#1f2937] text-[20px] whitespace-nowrap">Marketing Managed</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[28px] text-[#1f2937] text-[19px] sm:text-[20px]">Marketing Managed</p>
     </div>
   );
 }
 
 function Container13() {
   return (
-    <div className="flex-[1_0_0] min-h-px min-w-px relative w-full" data-name="Container">
-      <div className="content-stretch flex flex-col gap-[12px] items-start px-[32px] py-[24px] relative size-full">
+    <div className="relative w-full flex-1 flex flex-col" data-name="Container">
+      <div className="content-stretch flex flex-col gap-3 items-start px-6 sm:px-8 py-7 w-full">
         <Container14 />
-        <div className="font-['General_Sans:Medium',sans-serif] leading-[0] not-italic relative shrink-0 text-[#6b7280] text-[16px] w-full whitespace-pre-wrap">
-          <p className="leading-[22px] mb-0">{`Social, content, leads, engagement  fully handled. Ads launched and optimized automatically.`}</p>
-          <p className="leading-[22px]">Your AI marketing team never sleeps.</p>
+        <div className="font-['General_Sans:Medium',sans-serif] text-[#6b7280] text-[15px] sm:text-[16px] w-full space-y-2 leading-[22px]">
+          <p>Social, content, leads, engagement fully handled. Ads launched and optimized automatically.</p>
+          <p>Your AI marketing team never sleeps.</p>
         </div>
       </div>
     </div>
@@ -972,13 +993,13 @@ function Container13() {
 
 function Container10() {
   return (
-    <div className="bg-white h-full relative rounded-[24px] shrink-0 w-full max-w-[357px]" data-name="Container">
-      <div className="content-stretch flex flex-col items-start overflow-clip relative rounded-[inherit] size-full">
-        <PhoneCard1 />
-        <Container13 />
-      </div>
-      <div aria-hidden="true" className="absolute border border-[#e5e7eb] border-solid inset-[-1px] pointer-events-none rounded-[25px] shadow-[0px_1px_2px_-1px_rgba(0,0,0,0.1),0px_1px_3px_0px_rgba(0,0,0,0.1)]" />
-    </div>
+    <article
+      className="bg-white flex flex-col rounded-[24px] border border-[#e5e7eb] shadow-[0_1px_3px_rgba(0,0,0,0.06)] overflow-hidden w-full max-w-[380px] h-full"
+      data-name="How it works — step 2"
+    >
+      <PhoneCard1 />
+      <Container13 />
+    </article>
   );
 }
 
@@ -1064,7 +1085,9 @@ function Container17() {
 function Container16() {
   return (
     <div className="content-stretch flex flex-col gap-[12px] items-center justify-center relative shrink-0 w-full" data-name="Container">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[24px] not-italic relative shrink-0 text-[#0d3d7a] text-[16px] whitespace-nowrap">Lora on Autopilot</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[24px] not-italic relative shrink-0 text-[#0d3d7a] text-[16px] text-center px-1">
+        Lora on Autopilot
+      </p>
       <Container17 />
     </div>
   );
@@ -1072,11 +1095,9 @@ function Container16() {
 
 function PhoneCard2() {
   return (
-    <div className="bg-[#badaff] h-[256px] relative shrink-0 w-full" data-name="PhoneCard">
-      <div className="flex flex-col items-center justify-center size-full">
-        <div className="content-stretch flex flex-col items-center justify-center px-[32px] py-[8px] relative size-full">
-          <Container16 />
-        </div>
+    <div className="bg-[#E0EDFF] relative w-full flex flex-col" data-name="PhoneCard">
+      <div className="flex flex-col items-center justify-center px-4 py-8 w-full min-h-[240px]">
+        <Container16 />
       </div>
     </div>
   );
@@ -1096,20 +1117,18 @@ function Container27() {
   return (
     <div className="content-stretch flex gap-[12px] h-[28px] items-center relative shrink-0 w-full" data-name="Container">
       <Text2 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[28px] not-italic relative shrink-0 text-[#1f2937] text-[20px] whitespace-nowrap">Grow on autopilot</p>
+      <p className="font-['Satoshi:Bold',sans-serif] leading-[28px] text-[#1f2937] text-[19px] sm:text-[20px]">Grow on autopilot</p>
     </div>
   );
 }
 
 function Container26() {
   return (
-    <div className="relative shrink-0 w-full" data-name="Container">
-      <div className="content-stretch flex flex-col gap-[12px] items-start px-[32px] py-[24px] relative w-full">
+    <div className="relative w-full flex-1 flex flex-col" data-name="Container">
+      <div className="content-stretch flex flex-col gap-3 items-start px-6 sm:px-8 py-7 w-full">
         <Container27 />
-        <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] not-italic relative shrink-0 text-[#6b7280] text-[16px] w-full">
-          Track performance. Scale what works. Improve continuously. More traffic, more conversions, more revenue
-          <br aria-hidden="true" />
-          while your AI marketing team keeps optimizing
+        <p className="font-['General_Sans:Medium',sans-serif] leading-[22px] text-[#6b7280] text-[15px] sm:text-[16px] w-full">
+          Track performance. Scale what works. Improve continuously. More traffic, more conversions, more revenue while your AI marketing team keeps optimizing.
         </p>
       </div>
     </div>
@@ -1118,29 +1137,23 @@ function Container26() {
 
 function Container15() {
   return (
-    <div className="bg-white relative rounded-[24px] shrink-0 w-[357px]" data-name="Container">
-      <div className="content-stretch flex flex-col items-start overflow-clip relative rounded-[inherit] w-full">
-        <PhoneCard2 />
-        <Container26 />
-      </div>
-      <div aria-hidden="true" className="absolute border border-[#e5e7eb] border-solid inset-[-1px] pointer-events-none rounded-[25px] shadow-[0px_1px_2px_-1px_rgba(0,0,0,0.1),0px_1px_3px_0px_rgba(0,0,0,0.1)]" />
-    </div>
+    <article
+      className="bg-white flex flex-col rounded-[24px] border border-[#e5e7eb] shadow-[0_1px_3px_rgba(0,0,0,0.06)] overflow-hidden w-full max-w-[380px] h-full"
+      data-name="How it works — step 3"
+    >
+      <PhoneCard2 />
+      <Container26 />
+    </article>
   );
 }
 
 function Container4() {
   return (
-    <div className="relative shrink-0 w-full" data-name="Container">
-      <div className="flex flex-row items-center justify-center size-full">
-        <div className="flex flex-wrap gap-[24px] items-center justify-center rpx-80b relative w-full">
-          <div className="flex flex-row items-center self-stretch">
-            <Container5 />
-          </div>
-          <div className="flex flex-row items-center self-stretch">
-            <Container10 />
-          </div>
-          <Container15 />
-        </div>
+    <div className="relative w-full max-w-[1200px] mx-auto" data-name="How it works cards">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-6 xl:gap-8 w-full px-4 sm:px-6 justify-items-center lg:justify-items-stretch items-stretch">
+        <Container5 />
+        <Container10 />
+        <Container15 />
       </div>
     </div>
   );
@@ -1149,8 +1162,8 @@ function Container4() {
 function App() {
   return (
     <div className="bg-white h-auto relative shrink-0 w-full" data-name="App">
-      <div className="flex flex-col items-center justify-center size-full">
-        <div className="content-stretch flex flex-col rgap-80c items-center justify-center pt-[40px] rpx-80 relative w-full py-12">
+      <div className="flex flex-col items-center justify-center w-full">
+        <div className="flex flex-col gap-12 sm:gap-14 lg:gap-16 items-center w-full py-12 sm:py-16 rpx-80">
           <Frame28 />
           <Container4 />
         </div>
@@ -1177,840 +1190,10 @@ function Container29() {
   );
 }
 
-function Text3() {
-  return (
-    <div className="h-[20px] relative shrink-0 w-[10.5px]" data-name="Text">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <p className="-translate-x-1/2 absolute font-['Inter:Bold',sans-serif] font-bold leading-[20px] left-[5.5px] not-italic text-[#4285f4] text-[14px] text-center top-[0.5px] tracking-[-0.1504px] whitespace-nowrap">G</p>
-      </div>
-    </div>
-  );
-}
-
-function App1() {
-  return (
-    <div className="bg-white relative rounded-[16777200px] shrink-0 size-[28px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center px-[8.75px] relative size-full">
-        <Text3 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon() {
-  return (
-    <div className="absolute bg-[#4285f4] content-stretch flex items-center justify-center left-[80px] px-[14px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App1 />
-    </div>
-  );
-}
-
-function Icon() {
-  return (
-    <div className="h-[24px] overflow-clip relative shrink-0 w-full" data-name="Icon">
-      <div className="absolute inset-[16.67%_6.24%_16.65%_6.26%]" data-name="Vector">
-        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 20.9994 16.0042">
-          <path d={svgPaths.p1b7db3a0} fill="var(--fill-0, white)" id="Vector" />
-        </svg>
-      </div>
-    </div>
-  );
-}
-
-function App2() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
-        <Icon />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon1() {
-  return (
-    <div className="absolute bg-[#5865f2] content-stretch flex items-center justify-center left-[160px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App2 />
-    </div>
-  );
-}
-
-function Container32() {
-  return <div className="absolute bg-white left-0 rounded-[6px] size-[11px] top-0" data-name="Container" />;
-}
-
-function Container33() {
-  return <div className="absolute bg-white left-[13px] rounded-[6px] size-[11px] top-0" data-name="Container" />;
-}
-
-function Container34() {
-  return <div className="absolute bg-white left-0 rounded-[6px] size-[11px] top-[13px]" data-name="Container" />;
-}
-
-function Container35() {
-  return <div className="absolute bg-white left-[13px] rounded-[6px] size-[11px] top-[13px]" data-name="Container" />;
-}
-
-function App3() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <Container32 />
-        <Container33 />
-        <Container34 />
-        <Container35 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon2() {
-  return (
-    <div className="absolute bg-[#ff6b6b] content-stretch flex items-center justify-center left-[320px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App3 />
-    </div>
-  );
-}
-
-function Icon1() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="Icon">
-      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 24 24">
-        <g id="Icon">
-          <path d={svgPaths.p3d19f300} fill="var(--fill-0, white)" id="Vector" stroke="var(--stroke-0, white)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
-        </g>
-      </svg>
-    </div>
-  );
-}
-
-function IntegrationIcon3() {
-  return (
-    <div className="absolute bg-[#1877f2] content-stretch flex items-center justify-center left-[400px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <Icon1 />
-    </div>
-  );
-}
-
-function Icon2() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="Icon">
-      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 24 24">
-        <g id="Icon">
-          <path d={svgPaths.p4fdb300} id="Vector" stroke="var(--stroke-0, white)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
-          <path d={svgPaths.p39557800} id="Vector_2" stroke="var(--stroke-0, white)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
-          <path d="M17.5 6.5H17.51" id="Vector_3" stroke="var(--stroke-0, white)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
-        </g>
-      </svg>
-    </div>
-  );
-}
-
-function IntegrationIcon4() {
-  return (
-    <div className="absolute bg-[#e4405f] content-stretch flex items-center justify-center left-[480px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <Icon2 />
-    </div>
-  );
-}
-
-function App4() {
-  return (
-    <div className="relative shrink-0 size-[20px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <p className="-translate-x-1/2 absolute font-['Inter:Bold','Noto_Sans:Bold',sans-serif] font-bold leading-[24px] left-[9.66px] not-italic text-[16px] text-center text-white top-[-0.5px] tracking-[-0.3125px] whitespace-nowrap">𝕏</p>
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon5() {
-  return (
-    <div className="absolute bg-black content-stretch flex items-center justify-center left-[560px] px-[18px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App4 />
-    </div>
-  );
-}
-
-function Icon3() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="Icon">
-      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 24 24">
-        <g id="Icon">
-          <path d={svgPaths.p30958080} fill="var(--fill-0, white)" id="Vector" stroke="var(--stroke-0, white)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
-          <path d="M6 9H2V21H6V9Z" fill="var(--fill-0, white)" id="Vector_2" stroke="var(--stroke-0, white)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
-          <path d={svgPaths.p1bb3a100} fill="var(--fill-0, white)" id="Vector_3" stroke="var(--stroke-0, white)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
-        </g>
-      </svg>
-    </div>
-  );
-}
-
-function IntegrationIcon6() {
-  return (
-    <div className="absolute bg-[#0a66c2] content-stretch flex items-center justify-center left-[640px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <Icon3 />
-    </div>
-  );
-}
-
-function Icon4() {
-  return (
-    <div className="h-[24px] overflow-clip relative shrink-0 w-full" data-name="Icon">
-      <div className="absolute inset-[8.33%_14.04%_8.36%_13.33%]" data-name="Vector">
-        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 17.4309 19.9942">
-          <path d={svgPaths.p11ca1400} fill="var(--fill-0, #00F2EA)" id="Vector" />
-        </svg>
-      </div>
-    </div>
-  );
-}
-
-function App5() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
-        <Icon4 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon7() {
-  return (
-    <div className="absolute bg-black content-stretch flex items-center justify-center left-[720px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App5 />
-    </div>
-  );
-}
-
-function Icon5() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="Icon">
-      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 24 24">
-        <g id="Icon">
-          <path d={svgPaths.p2a798400} fill="var(--fill-0, white)" id="Vector" stroke="var(--stroke-0, white)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
-          <path d="M10 15L15 12L10 9V15Z" fill="var(--fill-0, white)" id="Vector_2" stroke="var(--stroke-0, white)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
-        </g>
-      </svg>
-    </div>
-  );
-}
-
-function IntegrationIcon8() {
-  return (
-    <div className="absolute bg-[red] content-stretch flex items-center justify-center left-0 opacity-40 px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <Icon5 />
-    </div>
-  );
-}
-
-function Icon6() {
-  return (
-    <div className="relative shrink-0 size-[20px]" data-name="Icon">
-      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 20 20">
-        <g id="Icon">
-          <path d={svgPaths.p2ffa5d80} fill="var(--fill-0, white)" id="Vector" stroke="var(--stroke-0, white)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.66667" />
-        </g>
-      </svg>
-    </div>
-  );
-}
-
-function IntegrationIcon9() {
-  return (
-    <div className="absolute bg-[#1da1f2] content-stretch flex items-center justify-center left-[240px] opacity-50 px-[18px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <Icon6 />
-    </div>
-  );
-}
-
-function App6() {
-  return <div className="bg-[rgba(255,255,255,0.2)] rounded-[4px] shrink-0 size-[24px]" data-name="App" />;
-}
-
-function IntegrationIcon10() {
-  return (
-    <div className="absolute bg-[#1a1a1a] content-stretch flex items-center justify-center left-[800px] opacity-40 px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App6 />
-    </div>
-  );
-}
-
-function Container31() {
-  return (
-    <div className="h-[56px] relative shrink-0 w-[856px]" data-name="Container">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <IntegrationIcon />
-        <IntegrationIcon1 />
-        <IntegrationIcon2 />
-        <IntegrationIcon3 />
-        <IntegrationIcon4 />
-        <IntegrationIcon5 />
-        <IntegrationIcon6 />
-        <IntegrationIcon7 />
-        <IntegrationIcon8 />
-        <IntegrationIcon9 />
-        <IntegrationIcon10 />
-      </div>
-    </div>
-  );
-}
-
-function Text4() {
-  return (
-    <div className="h-[16px] relative shrink-0 w-[8.789px]" data-name="Text">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <p className="-translate-x-1/2 absolute font-['Inter:Bold',sans-serif] font-bold leading-[16px] left-[4.5px] not-italic text-[#ff6900] text-[12px] text-center top-px whitespace-nowrap">A</p>
-      </div>
-    </div>
-  );
-}
-
-function Container37() {
-  return (
-    <div className="bg-white relative rounded-[6px] shrink-0 size-[20px]" data-name="Container">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center pl-[5.602px] pr-[5.609px] relative size-full">
-        <Text4 />
-      </div>
-    </div>
-  );
-}
-
-function App7() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center px-[2px] relative size-full">
-        <Container37 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon11() {
-  return (
-    <div className="absolute bg-[#ff6900] content-stretch flex items-center justify-center left-[80px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App7 />
-    </div>
-  );
-}
-
-function Container38() {
-  return <div className="bg-black rounded-[6px] shrink-0 size-[16px]" data-name="Container" />;
-}
-
-function App8() {
-  return (
-    <div className="bg-white relative rounded-[4px] shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center px-[4px] relative size-full">
-        <Container38 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon12() {
-  return (
-    <div className="absolute bg-black content-stretch flex items-center justify-center left-[160px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App8 />
-    </div>
-  );
-}
-
-function Icon7() {
-  return (
-    <div className="h-[24px] overflow-clip relative shrink-0 w-full" data-name="Icon">
-      <div className="absolute inset-[0_0.24%]" data-name="Vector">
-        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 23.8861 24">
-          <path d={svgPaths.p1446d780} fill="var(--fill-0, white)" id="Vector" />
-        </svg>
-      </div>
-    </div>
-  );
-}
-
-function App9() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
-        <Icon7 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon13() {
-  return (
-    <div className="absolute bg-[#25d366] content-stretch flex items-center justify-center left-[240px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App9 />
-    </div>
-  );
-}
-
-function Icon8() {
-  return (
-    <div className="h-[24px] overflow-clip relative shrink-0 w-full" data-name="Icon">
-      <div className="absolute inset-[32.63%_18.52%_15.96%_27.85%]" data-name="Vector">
-        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 12.871 12.338">
-          <path d={svgPaths.p37d74d80} fill="var(--fill-0, white)" id="Vector" />
-        </svg>
-      </div>
-    </div>
-  );
-}
-
-function App10() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
-        <Icon8 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon14() {
-  return (
-    <div className="absolute bg-[#00b2ff] content-stretch flex items-center justify-center left-[320px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App10 />
-    </div>
-  );
-}
-
-function App11() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center relative size-full">
-        <p className="font-['Inter:Bold',sans-serif] font-bold leading-[28px] not-italic relative shrink-0 text-[18px] text-center text-white tracking-[-0.4395px] whitespace-nowrap">V</p>
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon15() {
-  return (
-    <div className="absolute bg-[#0052cc] content-stretch flex items-center justify-center left-[400px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App11 />
-    </div>
-  );
-}
-
-function Icon9() {
-  return (
-    <div className="h-[24px] overflow-clip relative shrink-0 w-full" data-name="Icon">
-      <div className="absolute inset-[41.67%]" data-name="Vector">
-        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 4 4">
-          <path d={svgPaths.p12ed5580} fill="var(--fill-0, white)" id="Vector" />
-        </svg>
-      </div>
-      <div className="absolute inset-[12.5%_41.67%_70.83%_41.67%]" data-name="Vector">
-        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 4 4">
-          <path d={svgPaths.p12ed5580} fill="var(--fill-0, white)" id="Vector" />
-        </svg>
-      </div>
-      <div className="absolute inset-[27.08%_66.67%_56.25%_16.67%]" data-name="Vector">
-        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 4 4">
-          <path d={svgPaths.p12ed5580} fill="var(--fill-0, white)" id="Vector" />
-        </svg>
-      </div>
-      <div className="absolute inset-[27.08%_16.67%_56.25%_66.67%]" data-name="Vector">
-        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 4 4">
-          <path d={svgPaths.p12ed5580} fill="var(--fill-0, white)" id="Vector" />
-        </svg>
-      </div>
-      <div className="absolute inset-[56.25%_66.67%_27.08%_16.67%]" data-name="Vector">
-        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 4 4">
-          <path d={svgPaths.p12ed5580} fill="var(--fill-0, white)" id="Vector" />
-        </svg>
-      </div>
-      <div className="absolute inset-[56.25%_16.67%_27.08%_66.67%]" data-name="Vector">
-        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 4 4">
-          <path d={svgPaths.p12ed5580} fill="var(--fill-0, white)" id="Vector" />
-        </svg>
-      </div>
-      <div className="absolute inset-[70.83%_41.67%_12.5%_41.67%]" data-name="Vector">
-        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 4 4">
-          <path d={svgPaths.p12ed5580} fill="var(--fill-0, white)" id="Vector" />
-        </svg>
-      </div>
-    </div>
-  );
-}
-
-function App12() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
-        <Icon9 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon16() {
-  return (
-    <div className="absolute bg-[#4169e1] content-stretch flex items-center justify-center left-[480px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App12 />
-    </div>
-  );
-}
-
-function Container39() {
-  return <div className="bg-[#7b68ee] rounded-[16777200px] shrink-0 size-[16px]" data-name="Container" />;
-}
-
-function App13() {
-  return (
-    <div className="bg-white relative rounded-[16777200px] shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center px-[4px] relative size-full">
-        <Container39 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon17() {
-  return (
-    <div className="absolute bg-[#7b68ee] content-stretch flex items-center justify-center left-[560px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App13 />
-    </div>
-  );
-}
-
-function Icon10() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="Icon">
-      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 24 24">
-        <g id="Icon">
-          <path d={svgPaths.p13753e80} fill="var(--fill-0, white)" id="Vector" />
-        </g>
-      </svg>
-    </div>
-  );
-}
-
-function App14() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center relative size-full">
-        <Icon10 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon18() {
-  return (
-    <div className="absolute bg-[#ff4785] content-stretch flex items-center justify-center left-[640px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App14 />
-    </div>
-  );
-}
-
-function Icon11() {
-  return (
-    <div className="h-[24px] overflow-clip relative shrink-0 w-full" data-name="Icon">
-      <div className="absolute inset-[0_0_2.47%_0]" data-name="Vector">
-        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 24 23.4079">
-          <path d={svgPaths.p275cfc00} fill="var(--fill-0, white)" id="Vector" />
-        </svg>
-      </div>
-    </div>
-  );
-}
-
-function App15() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
-        <Icon11 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon19() {
-  return (
-    <div className="absolute bg-[#2d333a] content-stretch flex items-center justify-center left-0 opacity-40 px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App15 />
-    </div>
-  );
-}
-
-function App16() {
-  return <div className="bg-[rgba(255,255,255,0.2)] rounded-[4px] shrink-0 size-[24px]" data-name="App" />;
-}
-
-function IntegrationIcon20() {
-  return (
-    <div className="absolute bg-[#1a1a1a] content-stretch flex items-center justify-center left-[720px] opacity-40 px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App16 />
-    </div>
-  );
-}
-
-function Container36() {
-  return (
-    <div className="h-[56px] relative shrink-0 w-[776px]" data-name="Container">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <IntegrationIcon11 />
-        <IntegrationIcon12 />
-        <IntegrationIcon13 />
-        <IntegrationIcon14 />
-        <IntegrationIcon15 />
-        <IntegrationIcon16 />
-        <IntegrationIcon17 />
-        <IntegrationIcon18 />
-        <IntegrationIcon19 />
-        <IntegrationIcon20 />
-      </div>
-    </div>
-  );
-}
-
-function Icon12() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="Icon">
-      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 24 24">
-        <g id="Icon">
-          <path d={svgPaths.p2d351b00} fill="var(--fill-0, white)" id="Vector" />
-        </g>
-      </svg>
-    </div>
-  );
-}
-
-function App17() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center relative size-full">
-        <Icon12 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon21() {
-  return (
-    <div className="absolute bg-[#00c4cc] content-stretch flex items-center justify-center left-[80px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App17 />
-    </div>
-  );
-}
-
-function Icon13() {
-  return (
-    <div className="h-[24px] overflow-clip relative shrink-0 w-full" data-name="Icon">
-      <div className="absolute inset-[12.46%_4.17%_12.78%_4.17%]" data-name="Vector">
-        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 22 17.9437">
-          <path d={svgPaths.p1c214680} fill="var(--fill-0, white)" id="Vector" />
-        </svg>
-      </div>
-    </div>
-  );
-}
-
-function App18() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start relative size-full">
-        <Icon13 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon22() {
-  return (
-    <div className="absolute bg-[#1da1f2] content-stretch flex items-center justify-center left-[160px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App18 />
-    </div>
-  );
-}
-
-function Icon14() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="Icon">
-      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 24 24">
-        <g clipPath="url(#clip0_1_1617)" id="Icon">
-          <path d={svgPaths.p2a5e0400} fill="var(--fill-0, white)" id="Vector" />
-        </g>
-        <defs>
-          <clipPath id="clip0_1_1617">
-            <rect fill="white" height="24" width="24" />
-          </clipPath>
-        </defs>
-      </svg>
-    </div>
-  );
-}
-
-function App19() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center relative size-full">
-        <Icon14 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon23() {
-  return (
-    <div className="absolute bg-[#00b4d8] content-stretch flex items-center justify-center left-[240px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App19 />
-    </div>
-  );
-}
-
-function Icon15() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="Icon">
-      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 24 24">
-        <g clipPath="url(#clip0_1_1648)" id="Icon">
-          <path d={svgPaths.p275ee100} fill="var(--fill-0, white)" id="Vector" />
-        </g>
-        <defs>
-          <clipPath id="clip0_1_1648">
-            <rect fill="white" height="24" width="24" />
-          </clipPath>
-        </defs>
-      </svg>
-    </div>
-  );
-}
-
-function App20() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center relative size-full">
-        <Icon15 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon24() {
-  return (
-    <div className="absolute bg-[#08c] content-stretch flex items-center justify-center left-[320px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App20 />
-    </div>
-  );
-}
-
-function App21() {
-  return <div className="bg-white rounded-[16777200px] shrink-0 size-[24px]" data-name="App" />;
-}
-
-function IntegrationIcon25() {
-  return (
-    <div className="absolute bg-[#7289da] content-stretch flex items-center justify-center left-[400px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App21 />
-    </div>
-  );
-}
-
-function Icon16() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="Icon">
-      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 24 24">
-        <g clipPath="url(#clip0_1_1612)" id="Icon">
-          <path d={svgPaths.p179f5d00} fill="var(--fill-0, white)" id="Vector" />
-        </g>
-        <defs>
-          <clipPath id="clip0_1_1612">
-            <rect fill="white" height="24" width="24" />
-          </clipPath>
-        </defs>
-      </svg>
-    </div>
-  );
-}
-
-function App22() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center relative size-full">
-        <Icon16 />
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon26() {
-  return (
-    <div className="absolute bg-[#00d668] content-stretch flex items-center justify-center left-[480px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App22 />
-    </div>
-  );
-}
-
-function App23() {
-  return (
-    <div className="relative shrink-0 size-[24px]" data-name="App">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center relative size-full">
-        <p className="font-['Inter:Bold',sans-serif] font-bold leading-[24px] not-italic relative shrink-0 text-[16px] text-center text-white tracking-[-0.3125px] whitespace-nowrap">●●●</p>
-      </div>
-    </div>
-  );
-}
-
-function IntegrationIcon27() {
-  return (
-    <div className="absolute bg-[#6b46c1] content-stretch flex items-center justify-center left-[560px] px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App23 />
-    </div>
-  );
-}
-
-function App24() {
-  return <div className="bg-[rgba(255,255,255,0.2)] rounded-[16777200px] shrink-0 size-[24px]" data-name="App" />;
-}
-
-function IntegrationIcon28() {
-  return (
-    <div className="absolute bg-[#4a5568] content-stretch flex items-center justify-center left-0 opacity-30 px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App24 />
-    </div>
-  );
-}
-
-function App25() {
-  return <div className="bg-[rgba(255,255,255,0.2)] rounded-[4px] shrink-0 size-[24px]" data-name="App" />;
-}
-
-function IntegrationIcon29() {
-  return (
-    <div className="absolute bg-[#4a5568] content-stretch flex items-center justify-center left-[640px] opacity-30 px-[16px] rounded-[16777200px] size-[56px] top-0" data-name="IntegrationIcon">
-      <App25 />
-    </div>
-  );
-}
-
-function Container40() {
-  return (
-    <div className="flex-[1_0_0] min-h-px min-w-px relative w-[696px]" data-name="Container">
-      <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
-        <IntegrationIcon21 />
-        <IntegrationIcon22 />
-        <IntegrationIcon23 />
-        <IntegrationIcon24 />
-        <IntegrationIcon25 />
-        <IntegrationIcon26 />
-        <IntegrationIcon27 />
-        <IntegrationIcon28 />
-        <IntegrationIcon29 />
-      </div>
-    </div>
-  );
-}
-
 function Container30() {
   return (
     <div className="content-stretch flex flex-col gap-[24px] h-auto items-center relative shrink-0 w-full overflow-x-hidden" data-name="Container">
-      <Container31 />
-      <Container36 />
-      <Container40 />
+      <DesignLoraIntegrationStrips />
     </div>
   );
 }
@@ -2863,73 +2046,21 @@ function Frame38() {
 
 function Cotnet4() {
   return (
-    <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-center text-white w-full max-w-[620px] px-4" data-name="Cotnet">
-      <p className="font-['Satoshi:Bold',sans-serif] rlh-48 relative shrink-0 rfs-40b tracking-[-0.8px] whitespace-normal">Pricing</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full relative shrink-0 text-[20px] w-[min-content]">Watch how Loraloop manage marketing end to end</p>
-    </div>
-  );
-}
-
-function Button() {
-  return (
-    <div className="bg-[#1f2937] content-stretch flex items-center justify-center px-[16px] py-[14px] relative rounded-[300px] shrink-0" data-name="Button">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[20px] not-italic relative shrink-0 text-[14px] text-center text-white tracking-[0.21px] whitespace-nowrap">Month plan</p>
-    </div>
-  );
-}
-
-function Container99() {
-  return (
-    <div className="-translate-x-1/2 absolute bg-[#151109] content-stretch flex items-center justify-center left-1/2 px-[16.749px] py-[2.749px] rounded-[1280px] top-[-14px]" data-name="Container">
-      <div aria-hidden="true" className="absolute border-[0.749px] border-[rgba(213,165,91,0.4)] border-solid inset-0 pointer-events-none rounded-[1280px]" />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[16px] not-italic relative shrink-0 text-[#d5a55b] text-[12px] tracking-[0.3px] whitespace-nowrap">Save 30%</p>
-    </div>
-  );
-}
-
-function Button1() {
-  return (
-    <div className="content-stretch flex gap-[2px] items-center justify-center px-[16px] py-[14px] relative rounded-[300px] shrink-0" data-name="Button">
-      <div aria-hidden="true" className="absolute border border-[#374151] border-solid inset-0 pointer-events-none rounded-[300px]" />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[20px] not-italic relative shrink-0 text-[14px] text-center text-white tracking-[0.21px] whitespace-nowrap">12-month plan</p>
-      <Container99 />
-    </div>
-  );
-}
-
-function Container100() {
-  return (
-    <div className="-translate-x-1/2 absolute bg-[#151109] content-stretch flex items-start left-[calc(50%+0.25px)] px-[16.749px] py-[2.749px] rounded-[1280px] top-[-15px]" data-name="Container">
-      <div aria-hidden="true" className="absolute border-[0.749px] border-[rgba(213,165,91,0.4)] border-solid inset-0 pointer-events-none rounded-[1280px]" />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[16px] not-italic relative shrink-0 text-[#d5a55b] text-[12px] tracking-[0.3px] whitespace-nowrap">Save 15%</p>
-    </div>
-  );
-}
-
-function Button2() {
-  return (
-    <div className="content-stretch flex gap-[2px] items-center justify-center px-[16px] py-[14px] relative rounded-[300px] shrink-0" data-name="Button">
-      <div aria-hidden="true" className="absolute border border-[#374151] border-solid inset-0 pointer-events-none rounded-[300px]" />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[20px] not-italic relative shrink-0 text-[14px] text-center text-white tracking-[0.21px] whitespace-nowrap">3-month plan</p>
-      <Container100 />
-    </div>
-  );
-}
-
-function Segmenter() {
-  return (
-    <div className="bg-black content-stretch flex gap-[8px] items-center justify-center p-[8px] relative rounded-[300px] shrink-0" data-name="Segmenter">
-      <Button />
-      <Button1 />
-      <Button2 />
+    <div
+      className="content-stretch flex flex-col items-center justify-center not-italic relative shrink-0 text-center text-white w-full max-w-[640px] px-4"
+      data-name="Cotnet"
+    >
+      <p className="font-['General_Sans:Medium',sans-serif] text-[13px] font-medium uppercase tracking-[0.28em] text-[#14a148]">
+        Pricing
+      </p>
     </div>
   );
 }
 
 function Frame34() {
   return (
-    <div className="content-stretch flex flex-col items-center justify-center relative shrink-0">
-      <Segmenter />
+    <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full max-w-[min(100%,720px)] px-2">
+      <BillingSegmenter />
     </div>
   );
 }
@@ -2939,57 +2070,6 @@ function Frame41() {
     <div className="content-stretch flex flex-col gap-[42px] items-center relative shrink-0">
       <Cotnet4 />
       <Frame34 />
-    </div>
-  );
-}
-
-function Container102() {
-  return (
-    <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-name="Container">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[20px] not-italic relative shrink-0 text-[14px] text-white tracking-[0.21px] whitespace-nowrap">Solo</p>
-    </div>
-  );
-}
-
-function Frame24() {
-  return (
-    <div className="content-stretch flex items-end justify-center relative shrink-0">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[28px] relative shrink-0 text-[20px] text-white">$9.99</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] relative shrink-0 text-[#6b7280] text-[12px] tracking-[0.6px]">/mo</p>
-    </div>
-  );
-}
-
-function Container103() {
-  return (
-    <div className="content-stretch flex gap-[8px] items-baseline not-italic relative shrink-0 whitespace-nowrap" data-name="Container">
-      <p className="[text-decoration-skip-ink:none] decoration-solid font-['Satoshi:Bold',sans-serif] leading-[28px] line-through relative shrink-0 text-[#6b7280] text-[20px]">$19</p>
-      <Frame24 />
-    </div>
-  );
-}
-
-function PricingDetails() {
-  return (
-    <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Pricing Details">
-      <Container102 />
-      <Container103 />
-    </div>
-  );
-}
-
-function Pricing() {
-  return (
-    <div className="content-stretch flex flex-col gap-[24px] items-start relative shrink-0 w-full" data-name="Pricing">
-      <PricingDetails />
-      <div className="h-[40px] relative rounded-[120px] shrink-0 w-full" data-name="Button">
-        <div aria-hidden="true" className="absolute border border-[#374151] border-solid inset-0 pointer-events-none rounded-[120px]" />
-        <div className="flex flex-row items-center justify-center size-full">
-          <div className="content-stretch flex gap-[4px] items-center justify-center px-[12px] relative size-full">
-            <p className="font-['Satoshi:Bold',sans-serif] leading-[20px] not-italic relative shrink-0 text-[14px] text-white whitespace-nowrap">Get Loraloop</p>
-          </div>
-        </div>
-      </div>
     </div>
   );
 }
@@ -3145,7 +2225,7 @@ function Content() {
   return (
     <div className="relative shrink-0 w-full" data-name="Content">
       <div className="content-stretch flex flex-col gap-[16px] items-start pb-[48px] pt-[16px] px-[20px] relative w-full">
-        <Pricing />
+        <TierPricingColumn tier="solo" />
         <Features />
       </div>
     </div>
@@ -3162,57 +2242,6 @@ function Container101() {
           </div>
         </div>
         <Content />
-      </div>
-    </div>
-  );
-}
-
-function Container105() {
-  return (
-    <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-name="Container">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[20px] not-italic relative shrink-0 text-[14px] text-white tracking-[0.21px] whitespace-nowrap">pro</p>
-    </div>
-  );
-}
-
-function Frame25() {
-  return (
-    <div className="content-stretch flex items-end justify-center relative shrink-0">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[28px] relative shrink-0 text-[20px] text-white">$29.99</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] relative shrink-0 text-[#6b7280] text-[12px] tracking-[0.6px]">/mo</p>
-    </div>
-  );
-}
-
-function Container106() {
-  return (
-    <div className="content-stretch flex gap-[8px] items-baseline not-italic relative shrink-0 whitespace-nowrap" data-name="Container">
-      <p className="[text-decoration-skip-ink:none] decoration-solid font-['Satoshi:Bold',sans-serif] leading-[28px] line-through relative shrink-0 text-[#6b7280] text-[20px]">$49</p>
-      <Frame25 />
-    </div>
-  );
-}
-
-function PricingDetails1() {
-  return (
-    <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Pricing Details">
-      <Container105 />
-      <Container106 />
-    </div>
-  );
-}
-
-function Pricing1() {
-  return (
-    <div className="content-stretch flex flex-col gap-[24px] items-start relative shrink-0 w-full" data-name="Pricing">
-      <PricingDetails1 />
-      <div className="bg-[#4a8df5] h-[40px] relative rounded-[120px] shrink-0 w-full" data-name="Button">
-        <div aria-hidden="true" className="absolute border border-[#374151] border-solid inset-0 pointer-events-none rounded-[120px]" />
-        <div className="flex flex-row items-center justify-center size-full">
-          <div className="content-stretch flex gap-[4px] items-center justify-center px-[12px] relative size-full">
-            <p className="font-['Satoshi:Bold',sans-serif] leading-[20px] not-italic relative shrink-0 text-[14px] text-white whitespace-nowrap">Get Loraloop</p>
-          </div>
-        </div>
       </div>
     </div>
   );
@@ -3369,7 +2398,7 @@ function Content1() {
   return (
     <div className="relative shrink-0 w-full" data-name="Content">
       <div className="content-stretch flex flex-col gap-[16px] items-start pb-[48px] pt-[16px] px-[20px] relative w-full">
-        <Pricing1 />
+        <ProTierPricingColumn />
         <Features1 />
       </div>
     </div>
@@ -3400,57 +2429,6 @@ function PricingCard() {
           <Container104 />
         </div>
         <div aria-hidden="true" className="absolute border-[0.781px] border-[rgba(255,255,255,0.05)] border-solid inset-0 pointer-events-none rounded-[16px]" />
-      </div>
-    </div>
-  );
-}
-
-function Container108() {
-  return (
-    <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-name="Container">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[20px] not-italic relative shrink-0 text-[14px] text-white tracking-[0.21px] whitespace-nowrap">Agency</p>
-    </div>
-  );
-}
-
-function Frame26() {
-  return (
-    <div className="content-stretch flex items-end justify-center relative shrink-0">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[28px] relative shrink-0 text-[20px] text-white">$69.99</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] relative shrink-0 text-[#6b7280] text-[12px] tracking-[0.6px]">/mo</p>
-    </div>
-  );
-}
-
-function Container109() {
-  return (
-    <div className="content-stretch flex gap-[8px] items-baseline not-italic relative shrink-0 whitespace-nowrap" data-name="Container">
-      <p className="[text-decoration-skip-ink:none] decoration-solid font-['Satoshi:Bold',sans-serif] leading-[28px] line-through relative shrink-0 text-[#6b7280] text-[20px]">$89</p>
-      <Frame26 />
-    </div>
-  );
-}
-
-function PricingDetails2() {
-  return (
-    <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Pricing Details">
-      <Container108 />
-      <Container109 />
-    </div>
-  );
-}
-
-function Pricing2() {
-  return (
-    <div className="content-stretch flex flex-col gap-[24px] items-start relative shrink-0 w-full" data-name="Pricing">
-      <PricingDetails2 />
-      <div className="h-[40px] relative rounded-[120px] shrink-0 w-full" data-name="Button">
-        <div aria-hidden="true" className="absolute border border-[#374151] border-solid inset-0 pointer-events-none rounded-[120px]" />
-        <div className="flex flex-row items-center justify-center size-full">
-          <div className="content-stretch flex gap-[4px] items-center justify-center px-[12px] relative size-full">
-            <p className="font-['Satoshi:Bold',sans-serif] leading-[20px] not-italic relative shrink-0 text-[14px] text-white whitespace-nowrap">Get Loraloop</p>
-          </div>
-        </div>
       </div>
     </div>
   );
@@ -3607,7 +2585,7 @@ function Content2() {
   return (
     <div className="relative shrink-0 w-full" data-name="Content">
       <div className="content-stretch flex flex-col gap-[16px] items-start pb-[48px] pt-[16px] px-[20px] relative w-full">
-        <Pricing2 />
+        <TierPricingColumn tier="agency" />
         <Features2 />
       </div>
     </div>
@@ -3624,57 +2602,6 @@ function Container107() {
           </div>
         </div>
         <Content2 />
-      </div>
-    </div>
-  );
-}
-
-function Container111() {
-  return (
-    <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-name="Container">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[20px] not-italic relative shrink-0 text-[14px] text-white tracking-[0.21px] whitespace-nowrap">Enterprise</p>
-    </div>
-  );
-}
-
-function Frame35() {
-  return (
-    <div className="content-stretch flex items-end justify-center relative shrink-0">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[28px] relative shrink-0 text-[20px] text-white">$99.99</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] relative shrink-0 text-[#6b7280] text-[12px] tracking-[0.6px]">/mo</p>
-    </div>
-  );
-}
-
-function Container112() {
-  return (
-    <div className="content-stretch flex gap-[8px] items-baseline not-italic relative shrink-0 whitespace-nowrap" data-name="Container">
-      <p className="[text-decoration-skip-ink:none] decoration-solid font-['Satoshi:Bold',sans-serif] leading-[28px] line-through relative shrink-0 text-[#6b7280] text-[20px]">$189</p>
-      <Frame35 />
-    </div>
-  );
-}
-
-function PricingDetails3() {
-  return (
-    <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-name="Pricing Details">
-      <Container111 />
-      <Container112 />
-    </div>
-  );
-}
-
-function Pricing3() {
-  return (
-    <div className="content-stretch flex flex-col gap-[24px] items-start relative shrink-0 w-full" data-name="Pricing">
-      <PricingDetails3 />
-      <div className="h-[40px] relative rounded-[120px] shrink-0 w-full" data-name="Button">
-        <div aria-hidden="true" className="absolute border border-[#374151] border-solid inset-0 pointer-events-none rounded-[120px]" />
-        <div className="flex flex-row items-center justify-center size-full">
-          <div className="content-stretch flex gap-[4px] items-center justify-center px-[12px] relative size-full">
-            <p className="font-['Satoshi:Bold',sans-serif] leading-[20px] not-italic relative shrink-0 text-[14px] text-white whitespace-nowrap">Get Loraloop</p>
-          </div>
-        </div>
       </div>
     </div>
   );
@@ -3831,7 +2758,7 @@ function Content3() {
   return (
     <div className="relative shrink-0 w-full" data-name="Content">
       <div className="content-stretch flex flex-col gap-[16px] items-start pb-[48px] pt-[16px] px-[20px] relative w-full">
-        <Pricing3 />
+        <TierPricingColumn tier="enterprise" />
         <Features3 />
       </div>
     </div>
@@ -3881,10 +2808,12 @@ function Frame21() {
 
 function Frame42() {
   return (
-    <div className="content-stretch flex flex-col gap-[42px] items-center relative shrink-0 w-full">
-      <Frame41 />
-      <Frame21 />
-    </div>
+    <BillingProvider>
+      <div className="content-stretch flex flex-col gap-10 sm:gap-12 lg:gap-14 items-center relative shrink-0 w-full">
+        <Frame41 />
+        <Frame21 />
+      </div>
+    </BillingProvider>
   );
 }
 
@@ -3897,69 +2826,8 @@ function PriceAndFaq() {
   );
 }
 
-function Frame36() {
-  return (
-    <div className="content-stretch flex flex-col gap-[16px] items-center relative shrink-0 w-full">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[48px] relative shrink-0 text-[#1f2937] rfs-40b tracking-[-0.8px] whitespace-normal">{`Don't take our word for it`}</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full relative shrink-0 text-[#374151] text-[18px] w-[min-content]">{`Here's what our customers think about AI agents.`}</p>
-    </div>
-  );
-}
-
-function Container113() {
-  return (
-    <div className="content-stretch flex flex-col gap-[8px] items-center not-italic relative shrink-0 text-center" data-name="Container">
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[18px] relative shrink-0 text-[#14a148] text-[13px] tracking-[0.3px] whitespace-nowrap">CUSTOMERS</p>
-      <Frame36 />
-    </div>
-  );
-}
-
-function PhoneCard3() {
-  return (
-    <div className="relative rounded-[20px] shrink-0 w-full md:w-[35%] min-h-[200px] md:min-h-[280px]" data-name="PhoneCard">
-      <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[20px]">
-        <img alt="" className="absolute h-[102.37%] left-[-1.85%] max-w-none top-[-1.16%] w-[103.7%]" src={imgPhoneCard} />
-      </div>
-      <div className="size-full" />
-    </div>
-  );
-}
-
-function Container115() {
-  return (
-    <div className="flex-[1_0_0] h-full min-h-px min-w-px relative" data-name="Container">
-      <div className="content-stretch flex flex-col gap-[24px] items-start not-italic px-[32px] py-[48px] relative size-full">
-        <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] relative shrink-0 text-[#6b7280] text-[18px] w-full">{`Krzysztof Węcławowicz, Head of Fintech & Partnerships • Vola`}</p>
-        <p className="font-['Satoshi:Bold',sans-serif] leading-[40px] relative shrink-0 text-[#1f2937] text-[32px] tracking-[-0.48px] w-full">Revolut Business really helped us get control over our finances and manage our cashflow much better. It's user-friendly and I love using it.</p>
-      </div>
-    </div>
-  );
-}
-
-function Container114() {
-  return (
-    <div className="bg-white relative rounded-[32px] shrink-0 w-full" data-name="Container">
-      <div className="content-stretch flex flex-col md:flex-row items-start overflow-clip relative rounded-[inherit]">
-        <PhoneCard3 />
-        <Container115 />
-      </div>
-      <div aria-hidden="true" className="absolute border border-[#e5e7eb] border-solid inset-[-1px] pointer-events-none rounded-[33px]" />
-    </div>
-  );
-}
-
 function App26() {
-  return (
-    <div className="bg-white relative shrink-0 w-full" data-name="App">
-      <div className="flex flex-col items-center justify-center size-full">
-        <div className="content-stretch flex flex-col rgap-80b items-center justify-center rp-80 relative w-full">
-          <Container113 />
-          <Container114 />
-        </div>
-      </div>
-    </div>
-  );
+  return <CustomersSection />;
 }
 
 function TextGroupVertical13() {
@@ -4013,141 +2881,119 @@ function Frame31() {
   );
 }
 
+const FAQ_ITEMS = [
+  {
+    id: "1",
+    question: "What is Loraloop's AI employee?",
+    answer:
+      "Loraloop AI employees are autonomous digital workers that handle your marketing tasks end-to-end. They plan campaigns, create content, publish posts, run ads, track performance, and continuously optimize all without manual effort. Think of them as a full marketing team that works 24/7, never sleeps, and keeps improving results automatically.",
+  },
+  {
+    id: "2",
+    question: "What can I use Loraloop AI employees for?",
+    answer:
+      "Use them across your full marketing stack: social content, paid ads, email sequences, SEO and blog posts, creative variants, reporting, and ongoing optimization—so your team spends time on strategy while execution runs in the background.",
+  },
+  {
+    id: "3",
+    question: "Can AI employees replace human employees?",
+    answer:
+      "They are built to take on repetitive, high-volume execution and analysis—not to replace judgment, relationships, or creative direction. Most teams use Loraloop to amplify people: faster output, fewer handoffs, and more time for the work only humans should own.",
+  },
+] as const;
+
+function FaqToggleIcon({ expanded }: { expanded: boolean }) {
+  if (expanded) {
+    return (
+      <span className="flex h-5 w-5 shrink-0 items-center justify-center pt-0.5" aria-hidden>
+        <span className="h-[3px] w-5 rounded-full bg-[#60a5fa]" />
+      </span>
+    );
+  }
+  return (
+    <span className="flex h-5 w-5 shrink-0 items-center justify-center text-white pt-0.5" aria-hidden>
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" className="opacity-90">
+        <path d="M9 3.5v11M3.5 9h11" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+      </svg>
+    </span>
+  );
+}
+
+function FaqAccordion() {
+  const [openId, setOpenId] = useState<string | null>("1");
+
+  return (
+    <div className="flex w-full max-w-[924px] flex-col gap-4 sm:gap-5">
+      {FAQ_ITEMS.map((item) => {
+        const isOpen = openId === item.id;
+        return (
+          <div
+            key={item.id}
+            className="w-full rounded-[10px] bg-[#1A2232] p-4 sm:p-5 md:p-6 shadow-[0_1px_3px_rgba(0,0,0,0.08)]"
+          >
+            <button
+              type="button"
+              className="flex w-full gap-4 sm:gap-6 text-left items-start"
+              onClick={() => setOpenId(isOpen ? null : item.id)}
+              aria-expanded={isOpen}
+              aria-controls={`faq-panel-${item.id}`}
+              id={`faq-trigger-${item.id}`}
+            >
+              <span className="shrink-0 pt-0.5">
+                <FaqToggleIcon expanded={isOpen} />
+              </span>
+              <span className="min-w-0 flex-1 font-['Satoshi:Bold',sans-serif] text-[16px] sm:text-[17px] md:text-[18px] leading-snug text-white">
+                {item.question}
+              </span>
+            </button>
+            {isOpen ? (
+              <div
+                id={`faq-panel-${item.id}`}
+                role="region"
+                aria-labelledby={`faq-trigger-${item.id}`}
+                className="mt-4 pl-9 sm:pl-10 md:pl-11"
+              >
+                <p className="font-['General_Sans:Medium',sans-serif] text-[14px] sm:text-[15px] md:text-[16px] leading-[1.55] text-[#e5e7eb]">
+                  {item.answer}
+                </p>
+              </div>
+            ) : null}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
 function Cotnet5() {
   return (
-    <div className="content-stretch flex flex-col gap-[8px] items-center justify-center not-italic relative shrink-0 text-center text-white w-full max-w-[620px] px-4" data-name="Cotnet">
-      <p className="font-['Satoshi:Bold',sans-serif] rlh-48 relative shrink-0 rfs-40b tracking-[-0.8px] whitespace-normal">Frequently Asked Questions</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[28px] min-w-full relative shrink-0 text-[20px] w-[min-content]">Watch how Loraloop manage marketing end to end</p>
-    </div>
-  );
-}
-
-function Collapse() {
-  return (
-    <div className="h-[3px] relative shrink-0 w-[20px]" data-name="Collapse">
-      <div className="absolute bg-[#60a5fa] h-[3px] left-0 opacity-80 rounded-[20px] top-0 w-[20px]" data-name="Icon" />
-    </div>
-  );
-}
-
-function Frame22() {
-  return (
-    <div className="content-stretch flex flex-col gap-[23px] items-start not-italic relative shrink-0 w-full min-w-0">
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[24px] w-full opacity-88 relative shrink-0 rfs-18 text-white whitespace-normal">How long until we deliver your first blog post?</p>
-      <div className="flex flex-col font-['General_Sans:Medium',sans-serif] justify-center leading-[0] opacity-80 relative shrink-0 text-[#e5e7eb] text-[16px] w-full">
-        <p className="leading-[22px]">Really boy law county she unable her sister. Feet you off its like like six. Among sex are leave law built now. In built table in an rapid blush. Merits behind on afraid or warmly.</p>
-      </div>
-    </div>
-  );
-}
-
-function Frame23() {
-  return (
-    <div className="bg-[#1f2937] col-1 content-stretch flex gap-[32px] items-start ml-0 mt-0 p-[20px] relative rounded-[8px] row-1 w-full">
-      <Collapse />
-      <Frame22 />
-    </div>
-  );
-}
-
-function Card() {
-  return (
-    <div className="grid-rows-[max-content] inline-grid place-items-start relative shrink-0 w-full" data-name="Card">
-      <Frame23 />
-    </div>
-  );
-}
-
-function Frame() {
-  return (
-    <div className="h-[18px] overflow-clip relative shrink-0 w-[20.135px]">
-      <div className="absolute bg-[#f9fafc] h-[3px] left-0 opacity-80 rounded-[20px] top-[7.5px] w-[17.645px]" />
-      <div className="absolute flex h-[18px] items-center justify-center left-[7.35px] top-0 w-[2.941px]" style={{ "--transform-inner-width": "0", "--transform-inner-height": "0" } as React.CSSProperties}>
-        <div className="flex-none rotate-90">
-          <div className="bg-[#f9fafc] h-[2.941px] opacity-80 rounded-[20px] w-[18px]" />
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function Frame37() {
-  return (
-    <div className="bg-[#1f2937] col-1 content-stretch flex gap-[32px] items-center ml-0 mt-0 p-[20px] relative rounded-[8px] row-1 w-full">
-      <Frame />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[24px] not-italic opacity-88 relative shrink-0 text-[18px] text-white w-full whitespace-normal">How long until we deliver your first blog post?</p>
-    </div>
-  );
-}
-
-function Card1() {
-  return (
-    <div className="grid-rows-[max-content] inline-grid place-items-start relative shrink-0 w-full" data-name="Card">
-      <Frame37 />
-    </div>
-  );
-}
-
-function Frame1() {
-  return (
-    <div className="h-[18px] overflow-clip relative shrink-0 w-[20.135px]">
-      <div className="absolute bg-[#f9fafc] h-[3px] left-0 opacity-80 rounded-[20px] top-[7.5px] w-[17.645px]" />
-      <div className="absolute flex h-[18px] items-center justify-center left-[7.35px] top-0 w-[2.941px]" style={{ "--transform-inner-width": "0", "--transform-inner-height": "0" } as React.CSSProperties}>
-        <div className="flex-none rotate-90">
-          <div className="bg-[#f9fafc] h-[2.941px] opacity-80 rounded-[20px] w-[18px]" />
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function Frame40() {
-  return (
-    <div className="bg-[#1f2937] col-1 content-stretch flex gap-[32px] items-center ml-0 mt-0 p-[20px] relative rounded-[8px] row-1 w-full">
-      <Frame1 />
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[24px] not-italic opacity-88 relative shrink-0 text-[18px] text-white w-full whitespace-normal">How long until we deliver your first blog post?</p>
-    </div>
-  );
-}
-
-function Card2() {
-  return (
-    <div className="grid-rows-[max-content] inline-grid place-items-start relative shrink-0 w-full" data-name="Card">
-      <Frame40 />
-    </div>
-  );
-}
-
-function Frame18() {
-  return (
-    <div className="content-stretch flex flex-col gap-[23px] items-start justify-center leading-[0] relative shrink-0 w-full">
-      <Card />
-      <Card1 />
-      <Card2 />
-    </div>
-  );
-}
-
-function Frame20() {
-  return (
-    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full max-w-[924px]">
-      <Frame18 />
-    </div>
+    <header className="flex w-full max-w-[720px] flex-col gap-2 sm:gap-3 items-center text-center px-1" data-name="FAQ header">
+      <h2
+        id="faq-heading"
+        className="font-['Satoshi:Bold',sans-serif] text-balance text-[#111827] tracking-[-0.8px] w-full"
+        style={{ fontSize: "clamp(1.625rem, 4.2vw, 2.5rem)", lineHeight: 1.15 }}
+      >
+        Frequently Asked Questions
+      </h2>
+      <p className="font-['General_Sans:Medium',sans-serif] w-full max-w-[560px] text-[#6b7280] leading-relaxed px-1" style={{ fontSize: "clamp(0.9375rem, 2.2vw, 1.25rem)" }}>
+        Watch how Loraloop manage marketing end to end
+      </p>
+    </header>
   );
 }
 
 function Frame19() {
   return (
-    <div className="content-stretch flex flex-col gap-[42px] items-center justify-center relative shrink-0 w-full">
+    <section className="mx-auto flex w-full max-w-[1100px] flex-col items-center gap-8 sm:gap-10 lg:gap-[42px] rpx-80c" aria-labelledby="faq-heading">
       <Cotnet5 />
-      <Frame20 />
-    </div>
+      <FaqAccordion />
+    </section>
   );
 }
 
 function PriceAndFaq1() {
   return (
-    <div className="bg-black content-stretch flex flex-col items-center overflow-clip rpb-156 rpx-80c rpt-80 relative w-full" data-name="Price and FAQ">
+    <div className="bg-white content-stretch flex flex-col items-center overflow-clip rpb-156 rpt-80 relative w-full" data-name="FAQ">
       <Frame19 />
     </div>
   );
@@ -4198,7 +3044,7 @@ function Container118() {
       <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] min-w-full relative shrink-0 text-[#374151] text-[12px] w-[min-content]">Marketing Automation: The 2026 Playbook to Scale Client Work Without Adding Headcount</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] min-w-full relative shrink-0 text-[#374151] text-[12px] w-[min-content]">Marketing Automation: The 2026 Playbook to Scale Client Work Without Adding Headcount</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] min-w-full relative shrink-0 text-[#374151] text-[12px] w-[min-content]">Marketing Automation: The 2026 Playbook to Scale Client Work Without Adding Headcount</p>
-      <p className="font-['Inter:Regular',sans-serif] font-normal leading-[16px] relative shrink-0 text-[#1877f2] text-[12px] w-[169px]">View more</p>
+      <p className="font-['Inter:Regular',sans-serif] font-normal leading-[16px] relative shrink-0 text-[#1877f2] text-[12px] w-auto min-w-0">View more</p>
     </div>
   );
 }
@@ -4209,9 +3055,15 @@ function Container119() {
       <p className="font-['Inter:Semi_Bold',sans-serif] font-semibold leading-[20px] relative shrink-0 text-[#1f2937] text-[14px] tracking-[-0.1504px] whitespace-nowrap">Free AI Tools</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] relative shrink-0 text-[#374151] text-[12px] whitespace-nowrap">AI Article Writer</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] relative shrink-0 text-[#374151] text-[12px] whitespace-nowrap">AI Audio Ad Creator</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] relative shrink-0 text-[#374151] text-[12px] w-[169px]">AI Blog Conclusion Paragraph Generator</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] relative shrink-0 text-[#374151] text-[12px] w-[169px]">AI Blog Ideas And Titles Generator</p>
-      <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] relative shrink-0 text-[#374151] text-[12px] w-[169px]">AI Blog Introduction Generator</p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] relative shrink-0 text-[#374151] text-[12px] w-full max-w-[220px] break-words sm:break-normal">
+        AI Blog Conclusion Paragraph Generator
+      </p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] relative shrink-0 text-[#374151] text-[12px] w-full max-w-[220px] break-words sm:break-normal">
+        AI Blog Ideas And Titles Generator
+      </p>
+      <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] relative shrink-0 text-[#374151] text-[12px] w-full max-w-[220px] break-words sm:break-normal">
+        AI Blog Introduction Generator
+      </p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] relative shrink-0 text-[#374151] text-[12px] whitespace-nowrap">AI Blog Outline Generator</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] relative shrink-0 text-[#374151] text-[12px] whitespace-nowrap">AI Blog Section Completer</p>
       <p className="font-['General_Sans:Medium',sans-serif] leading-[16px] relative shrink-0 text-[#374151] text-[12px] whitespace-nowrap">AI Brand Voice Analyzer</p>
@@ -4224,17 +3076,20 @@ function Container119() {
 
 function Frame43() {
   return (
-    <div className="content-stretch flex flex-wrap gap-[24px] h-auto items-start relative shrink-0 w-full">
-      <div className="flex flex-[1_0_0] flex-row items-center self-stretch">
+    <div
+      className="flex w-full min-w-0 flex-wrap gap-x-8 gap-y-10 items-start justify-center sm:justify-between sm:gap-[24px] relative shrink-0"
+      data-name="Footer links"
+    >
+      <div className="flex min-w-0 w-full basis-full sm:basis-[calc(50%-1rem)] md:basis-[calc(25%-1.125rem)] md:max-w-none flex-row items-start self-stretch sm:max-w-[280px]">
         <Container116 />
       </div>
-      <div className="flex flex-[1_0_0] flex-row items-center self-stretch">
+      <div className="flex min-w-0 w-full basis-full sm:basis-[calc(50%-1rem)] md:basis-[calc(25%-1.125rem)] md:max-w-none flex-row items-start self-stretch sm:max-w-[280px]">
         <Container117 />
       </div>
-      <div className="flex flex-[1_0_0] flex-row items-center self-stretch">
+      <div className="flex min-w-0 w-full basis-full sm:basis-[calc(50%-1rem)] md:basis-[calc(25%-1.125rem)] md:max-w-none flex-row items-start self-stretch sm:max-w-[280px]">
         <Container118 />
       </div>
-      <div className="flex flex-[1_0_0] flex-row items-center self-stretch">
+      <div className="flex min-w-0 w-full basis-full sm:basis-[calc(50%-1rem)] md:basis-[calc(25%-1.125rem)] md:max-w-none flex-row items-start self-stretch sm:max-w-[280px]">
         <Container119 />
       </div>
     </div>
@@ -4243,15 +3098,23 @@ function Frame43() {
 
 function Frame11() {
   return (
-    <div className="content-stretch flex gap-[14px] items-center justify-center relative shrink-0 w-full max-w-[750px] overflow-hidden">
-      <div className="h-[116.52px] relative shrink-0 w-[129.728px]">
+    <div
+      className="flex w-full min-w-0 max-w-[750px] flex-col items-center justify-center gap-3 overflow-hidden px-2 sm:flex-row sm:gap-[clamp(10px,2vw,14px)] sm:px-0"
+      data-name="Footer wordmark"
+    >
+      <div className="relative aspect-[129.728/116.52] h-[clamp(3.25rem,20vw,7.283rem)] w-[clamp(3.65rem,22.5vw,8.108rem)] max-w-[min(40vw,129.728px)] shrink-0 sm:max-w-none">
         <div className="absolute inset-[-8.18%_-7.34%_-8.17%_-7.34%]">
-          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 148.775 135.571">
+          <svg className="block size-full" fill="none" preserveAspectRatio="xMidYMid meet" viewBox="0 0 148.775 135.571">
             <path d={svgPaths.pc82b900} id="Vector 1" stroke="var(--stroke-0, black)" strokeLinecap="round" strokeWidth="19.0476" />
           </svg>
         </div>
       </div>
-      <p className="font-['Satoshi:Bold',sans-serif] leading-[200px] not-italic relative shrink-0 text-[157.143px] text-black text-center whitespace-nowrap">oraLoop</p>
+      <p
+        className="min-w-0 max-w-full text-center font-['Satoshi:Bold',sans-serif] leading-none text-black"
+        style={{ fontSize: "clamp(2.25rem, 11vw, 9.821rem)" }}
+      >
+        oraLoop
+      </p>
     </div>
   );
 }
@@ -4267,7 +3130,7 @@ function Footer() {
 
 function Frame33() {
   return (
-    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full">
+    <div className="content-stretch flex flex-col items-start relative shrink-0 w-full min-w-0 overflow-x-clip">
       <Frame14 />
       <Frame31 />
       <PriceAndFaq1 />
@@ -4384,11 +3247,11 @@ function Frame7() {
 
 export default function LandingPage() {
   return (
-    <div className="bg-white content-stretch flex gap-[10px] items-center relative size-full" data-name="landing Page">
+    <div className="bg-white content-stretch flex gap-[10px] items-center relative min-h-screen w-full min-w-0" data-name="landing Page">
       <Frame33 />
       {/* Responsive header */}
       <div
-        className="-translate-x-1/2 absolute backdrop-blur-[8px] bg-[rgba(243,246,251,0.9)] flex items-center justify-between left-1/2 px-[24px] py-[8px] rounded-[30px] shadow-[0px_36.858px_13.981px_0px_rgba(227,233,254,0.02),0px_2.542px_5.084px_0px_rgba(186,201,250,0.15)] top-[20px] w-[calc(100%-32px)] max-w-[1120px]"
+        className="-translate-x-1/2 absolute backdrop-blur-[8px] bg-[rgba(243,246,251,0.9)] flex flex-wrap items-center justify-between gap-2 sm:gap-3 left-1/2 px-3 sm:px-6 py-[8px] rounded-[24px] sm:rounded-[30px] shadow-[0px_36.858px_13.981px_0px_rgba(227,233,254,0.02),0px_2.542px_5.084px_0px_rgba(186,201,250,0.15)] top-[12px] sm:top-[20px] w-[calc(100%-24px)] sm:w-[calc(100%-32px)] max-w-[1120px] min-w-0"
         data-name="Header"
       >
         {/* Logo always visible */}

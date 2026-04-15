@@ -98,7 +98,7 @@ export default function ResponsiveLayout({ children }: ResponsiveLayoutProps) {
         [data-name="Product Launch Video"] > div > div {
           width: 100% !important;
           height: auto !important;
-          aspect-ratio: 16/9 !important;
+          aspect-ratio: 1115 / 617 !important;
         }
         [data-name="Product Launch Video"] img {
           width: 100% !important;
@@ -214,11 +214,22 @@ export default function ResponsiveLayout({ children }: ResponsiveLayoutProps) {
         [data-name="Footer"] [class*="h-[376px]"] {
           height: auto !important;
         }
-        /* Footer logo text — scale to fit */
-        [data-name="Footer"] p[class*="text-[157px]"] {
-          font-size: clamp(3rem, 10vw, 157.143px) !important;
-          line-height: 1.1 !important;
+        /* Footer logo / wordmark — fluid type handled in source; ensure no clip */
+        [data-name="Footer wordmark"] {
+          max-width: 100% !important;
+        }
+        [data-name="Footer wordmark"] p {
           white-space: normal !important;
+        }
+
+        /* Footer link columns — full width on small screens */
+        [data-name="Footer links"] {
+          width: 100% !important;
+          max-width: min(1200px, 100%) !important;
+          margin-left: auto !important;
+          margin-right: auto !important;
+          padding-left: clamp(16px, 4vw, 24px) !important;
+          padding-right: clamp(16px, 4vw, 24px) !important;
         }
 
         /* ─── FRAME33 (main wrapper) ─── */
